@@ -1,0 +1,331 @@
+﻿chart,time_ms,removed,family,present,detected,nearby
+7KN,14357.143,none,lead,1,1,ch lead oh
+7KN,14357.143,none,oh,1,1,ch lead oh
+7KN,14357.143,none,ch,1,1,ch lead oh
+7KN,15214.286,none,lead,1,1,lead oh piano
+7KN,15214.286,none,oh,1,1,lead oh piano
+7KN,15214.286,none,ch,1,0,lead oh piano
+7KN,16071.429,none,lead,1,1,ch lead oh
+7KN,16071.429,none,oh,1,1,ch lead oh
+7KN,16071.429,none,ch,1,1,ch lead oh
+7KN,17785.714,none,lead,1,1,ch lead oh piano
+7KN,17785.714,none,oh,1,1,ch lead oh piano
+7KN,17785.714,none,ch,1,1,ch lead oh piano
+7KN,18642.857,none,lead,1,1,lead oh
+7KN,18642.857,none,oh,1,1,lead oh
+7KN,18642.857,none,ch,1,0,lead oh
+7KN,19500.0,none,lead,1,1,ch lead oh
+7KN,19500.0,none,oh,1,1,ch lead oh
+7KN,19500.0,none,ch,1,1,ch lead oh
+7KN,14357.143,lead,lead,0,0,ch oh
+7KN,14357.143,lead,oh,1,1,ch oh
+7KN,14357.143,lead,ch,1,1,ch oh
+7KN,15214.286,lead,lead,0,0,ch oh
+7KN,15214.286,lead,oh,1,1,ch oh
+7KN,15214.286,lead,ch,1,1,ch oh
+7KN,16071.429,lead,lead,0,0,ch oh
+7KN,16071.429,lead,oh,1,1,ch oh
+7KN,16071.429,lead,ch,1,1,ch oh
+7KN,17785.714,lead,lead,0,0,ch oh
+7KN,17785.714,lead,oh,1,1,ch oh
+7KN,17785.714,lead,ch,1,1,ch oh
+7KN,18642.857,lead,lead,0,0,ch oh
+7KN,18642.857,lead,oh,1,1,ch oh
+7KN,18642.857,lead,ch,1,1,ch oh
+7KN,19500.0,lead,lead,0,0,ch oh
+7KN,19500.0,lead,oh,1,1,ch oh
+7KN,19500.0,lead,ch,1,1,ch oh
+7KN,14357.143,oh,lead,1,1,lead oh
+7KN,14357.143,oh,oh,0,1,lead oh
+7KN,14357.143,oh,ch,1,0,lead oh
+7KN,15214.286,oh,lead,1,1,lead
+7KN,15214.286,oh,oh,0,0,lead
+7KN,15214.286,oh,ch,1,0,lead
+7KN,16071.429,oh,lead,1,1,ch lead
+7KN,16071.429,oh,oh,0,0,ch lead
+7KN,16071.429,oh,ch,1,1,ch lead
+7KN,17785.714,oh,lead,1,1,lead piano
+7KN,17785.714,oh,oh,0,0,lead piano
+7KN,17785.714,oh,ch,1,0,lead piano
+7KN,18642.857,oh,lead,1,1,lead
+7KN,18642.857,oh,oh,0,0,lead
+7KN,18642.857,oh,ch,1,0,lead
+7KN,19500.0,oh,lead,1,1,ch lead
+7KN,19500.0,oh,oh,0,0,ch lead
+7KN,19500.0,oh,ch,1,1,ch lead
+7KN,14357.143,ch,lead,1,1,ch lead oh
+7KN,14357.143,ch,oh,1,1,ch lead oh
+7KN,14357.143,ch,ch,0,1,ch lead oh
+7KN,15214.286,ch,lead,1,1,lead oh piano
+7KN,15214.286,ch,oh,1,1,lead oh piano
+7KN,15214.286,ch,ch,0,0,lead oh piano
+7KN,16071.429,ch,lead,1,1,lead oh
+7KN,16071.429,ch,oh,1,1,lead oh
+7KN,16071.429,ch,ch,0,0,lead oh
+7KN,17785.714,ch,lead,1,1,ch lead oh piano
+7KN,17785.714,ch,oh,1,1,ch lead oh piano
+7KN,17785.714,ch,ch,0,1,ch lead oh piano
+7KN,18642.857,ch,lead,1,1,lead oh
+7KN,18642.857,ch,oh,1,1,lead oh
+7KN,18642.857,ch,ch,0,0,lead oh
+7KN,19500.0,ch,lead,1,1,ch lead oh
+7KN,19500.0,ch,oh,1,1,ch lead oh
+7KN,19500.0,ch,ch,0,1,ch lead oh
+7KA,55285.714,none,bass,1,1,bass ch kick oh piano
+7KA,55285.714,none,piano,1,1,bass ch kick oh piano
+7KA,55607.143,none,bass,1,0,snare
+7KA,55607.143,none,piano,1,0,snare
+7KA,55928.571,none,bass,1,1,bass ch oh piano
+7KA,55928.571,none,piano,1,1,bass ch oh piano
+7KA,56250.0,none,bass,1,1,bass ch oh
+7KA,56250.0,none,piano,1,0,bass ch oh
+7KA,56785.714,none,bass,1,1,bass ch oh piano
+7KA,56785.714,none,piano,1,1,bass ch oh piano
+7KA,57107.143,none,bass,1,0,ch
+7KA,57107.143,none,piano,1,0,ch
+7KA,57428.571,none,bass,1,1,bass ch kick piano
+7KA,57428.571,none,piano,1,1,bass ch kick piano
+7KA,57750.0,none,bass,1,1,bass ch piano
+7KA,57750.0,none,piano,1,1,bass ch piano
+7KA,58071.429,none,bass,1,1,bass ch kick oh piano
+7KA,58071.429,none,piano,1,1,bass ch kick oh piano
+7KA,58178.571,none,bass,1,1,bass oh piano
+7KA,58178.571,none,piano,1,1,bass oh piano
+7KA,58285.714,none,bass,1,1,bass kick piano
+7KA,58285.714,none,piano,1,1,bass kick piano
+7KA,58714.286,none,bass,1,1,bass kick
+7KA,58714.286,none,piano,1,0,bass kick
+7KA,59035.714,none,bass,1,0,ch piano
+7KA,59035.714,none,piano,1,1,ch piano
+7KA,59357.143,none,bass,1,1,bass ch oh piano
+7KA,59357.143,none,piano,1,1,bass ch oh piano
+7KA,59678.571,none,bass,1,1,bass ch oh
+7KA,59678.571,none,piano,1,0,bass ch oh
+7KA,60214.286,none,bass,1,1,bass ch lead oh piano
+7KA,60214.286,none,piano,1,1,bass ch lead oh piano
+7KA,60535.714,none,bass,1,1,bass piano
+7KA,60535.714,none,piano,1,1,bass piano
+7KA,60857.143,none,bass,1,1,bass ch kick piano
+7KA,60857.143,none,piano,1,1,bass ch kick piano
+7KA,61178.571,none,bass,1,1,bass ch piano
+7KA,61178.571,none,piano,1,1,bass ch piano
+7KA,61500.0,none,bass,1,1,bass ch kick oh piano
+7KA,61500.0,none,piano,1,1,bass ch kick oh piano
+7KA,61607.143,none,bass,1,1,bass oh piano
+7KA,61607.143,none,piano,1,1,bass oh piano
+7KA,61714.286,none,bass,1,0,kick piano
+7KA,61714.286,none,piano,1,1,kick piano
+7KA,62142.857,none,bass,1,1,bass kick
+7KA,62142.857,none,piano,1,0,bass kick
+7KA,62464.286,none,bass,1,1,bass
+7KA,62464.286,none,piano,1,0,bass
+7KA,62785.714,none,bass,1,1,bass ch oh piano
+7KA,62785.714,none,piano,1,1,bass ch oh piano
+7KA,63107.143,none,bass,1,1,bass ch oh
+7KA,63107.143,none,piano,1,0,bass ch oh
+7KA,63642.857,none,bass,1,1,bass ch oh piano
+7KA,63642.857,none,piano,1,1,bass ch oh piano
+7KA,63964.286,none,bass,1,1,bass ch piano
+7KA,63964.286,none,piano,1,1,bass ch piano
+7KA,64285.714,none,bass,1,1,bass ch kick piano
+7KA,64285.714,none,piano,1,1,bass ch kick piano
+7KA,64607.143,none,bass,1,1,bass piano
+7KA,64607.143,none,piano,1,1,bass piano
+7KA,64928.571,none,bass,1,1,bass ch kick oh piano
+7KA,64928.571,none,piano,1,1,bass ch kick oh piano
+7KA,65035.714,none,bass,1,1,bass oh piano
+7KA,65035.714,none,piano,1,1,bass oh piano
+7KA,65142.857,none,bass,1,0,kick piano
+7KA,65142.857,none,piano,1,1,kick piano
+7KA,65571.429,none,bass,1,1,bass ch kick
+7KA,65571.429,none,piano,1,0,bass ch kick
+7KA,65892.857,none,bass,1,1,bass
+7KA,65892.857,none,piano,1,0,bass
+7KA,66214.286,none,bass,1,1,bass ch oh piano
+7KA,66214.286,none,piano,1,1,bass ch oh piano
+7KA,66535.714,none,bass,1,1,bass ch oh
+7KA,66535.714,none,piano,1,0,bass ch oh
+7KA,67071.429,none,bass,1,1,bass ch oh piano
+7KA,67071.429,none,piano,1,1,bass ch oh piano
+7KA,67392.857,none,bass,1,1,bass piano
+7KA,67392.857,none,piano,1,1,bass piano
+7KA,67714.286,none,bass,1,1,bass ch kick piano
+7KA,67714.286,none,piano,1,1,bass ch kick piano
+7KA,68035.714,none,bass,1,1,bass piano
+7KA,68035.714,none,piano,1,1,bass piano
+7KA,68357.143,none,bass,1,1,bass ch kick oh piano snare
+7KA,68357.143,none,piano,1,1,bass ch kick oh piano snare
+7KA,68464.286,none,bass,1,0,oh snare
+7KA,68464.286,none,piano,1,0,oh snare
+7KA,55285.714,bass,bass,0,0,kick
+7KA,55285.714,bass,piano,1,0,kick
+7KA,55607.143,bass,bass,0,0,snare
+7KA,55607.143,bass,piano,1,0,snare
+7KA,55928.571,bass,bass,0,0,ch oh piano snare
+7KA,55928.571,bass,piano,1,1,ch oh piano snare
+7KA,56250.0,bass,bass,0,0,ch oh piano
+7KA,56250.0,bass,piano,1,1,ch oh piano
+7KA,56785.714,bass,bass,0,0,ch oh piano
+7KA,56785.714,bass,piano,1,1,ch oh piano
+7KA,57107.143,bass,bass,0,0,ch
+7KA,57107.143,bass,piano,1,0,ch
+7KA,57428.571,bass,bass,0,0,ch kick piano
+7KA,57428.571,bass,piano,1,1,ch kick piano
+7KA,57750.0,bass,bass,0,0,piano
+7KA,57750.0,bass,piano,1,1,piano
+7KA,58071.429,bass,bass,0,0,ch kick oh piano
+7KA,58071.429,bass,piano,1,1,ch kick oh piano
+7KA,58178.571,bass,bass,0,0,oh piano
+7KA,58178.571,bass,piano,1,1,oh piano
+7KA,58285.714,bass,bass,0,0,kick piano
+7KA,58285.714,bass,piano,1,1,kick piano
+7KA,58714.286,bass,bass,0,0,kick piano
+7KA,58714.286,bass,piano,1,1,kick piano
+7KA,59035.714,bass,bass,0,0,piano
+7KA,59035.714,bass,piano,1,1,piano
+7KA,59357.143,bass,bass,0,0,ch oh piano
+7KA,59357.143,bass,piano,1,1,ch oh piano
+7KA,59678.571,bass,bass,0,0,ch oh
+7KA,59678.571,bass,piano,1,0,ch oh
+7KA,60214.286,bass,bass,0,0,ch oh piano
+7KA,60214.286,bass,piano,1,1,ch oh piano
+7KA,60535.714,bass,bass,0,0,piano
+7KA,60535.714,bass,piano,1,1,piano
+7KA,60857.143,bass,bass,0,0,ch kick piano
+7KA,60857.143,bass,piano,1,1,ch kick piano
+7KA,61178.571,bass,bass,0,0,piano
+7KA,61178.571,bass,piano,1,1,piano
+7KA,61500.0,bass,bass,0,0,ch kick oh piano
+7KA,61500.0,bass,piano,1,1,ch kick oh piano
+7KA,61607.143,bass,bass,0,0,ch oh piano
+7KA,61607.143,bass,piano,1,1,ch oh piano
+7KA,61714.286,bass,bass,0,0,ch kick piano
+7KA,61714.286,bass,piano,1,1,ch kick piano
+7KA,62142.857,bass,bass,0,0,kick piano
+7KA,62142.857,bass,piano,1,1,kick piano
+7KA,62464.286,bass,bass,0,0,piano
+7KA,62464.286,bass,piano,1,1,piano
+7KA,62785.714,bass,bass,0,0,ch oh piano
+7KA,62785.714,bass,piano,1,1,ch oh piano
+7KA,63107.143,bass,bass,0,0,ch oh
+7KA,63107.143,bass,piano,1,0,ch oh
+7KA,63642.857,bass,bass,0,0,ch oh piano
+7KA,63642.857,bass,piano,1,1,ch oh piano
+7KA,63964.286,bass,bass,0,0,ch piano
+7KA,63964.286,bass,piano,1,1,ch piano
+7KA,64285.714,bass,bass,0,0,ch kick piano
+7KA,64285.714,bass,piano,1,1,ch kick piano
+7KA,64607.143,bass,bass,0,0,piano
+7KA,64607.143,bass,piano,1,1,piano
+7KA,64928.571,bass,bass,0,0,ch kick oh piano
+7KA,64928.571,bass,piano,1,1,ch kick oh piano
+7KA,65035.714,bass,bass,0,0,ch oh piano
+7KA,65035.714,bass,piano,1,1,ch oh piano
+7KA,65142.857,bass,bass,0,0,kick piano
+7KA,65142.857,bass,piano,1,1,kick piano
+7KA,65571.429,bass,bass,0,0,ch kick
+7KA,65571.429,bass,piano,1,0,ch kick
+7KA,65892.857,bass,bass,0,0,
+7KA,65892.857,bass,piano,1,0,
+7KA,66214.286,bass,bass,0,0,ch oh
+7KA,66214.286,bass,piano,1,0,ch oh
+7KA,66535.714,bass,bass,0,0,ch oh
+7KA,66535.714,bass,piano,1,0,ch oh
+7KA,67071.429,bass,bass,0,0,ch oh piano
+7KA,67071.429,bass,piano,1,1,ch oh piano
+7KA,67392.857,bass,bass,0,0,
+7KA,67392.857,bass,piano,1,0,
+7KA,67714.286,bass,bass,0,0,ch kick piano
+7KA,67714.286,bass,piano,1,1,ch kick piano
+7KA,68035.714,bass,bass,0,0,piano
+7KA,68035.714,bass,piano,1,1,piano
+7KA,68357.143,bass,bass,0,0,ch kick oh piano snare
+7KA,68357.143,bass,piano,1,1,ch kick oh piano snare
+7KA,68464.286,bass,bass,0,0,oh piano snare
+7KA,68464.286,bass,piano,1,1,oh piano snare
+7KA,55285.714,piano,bass,1,1,bass ch kick oh
+7KA,55285.714,piano,piano,0,0,bass ch kick oh
+7KA,55607.143,piano,bass,1,0,ch
+7KA,55607.143,piano,piano,0,0,ch
+7KA,55928.571,piano,bass,1,1,bass ch oh piano
+7KA,55928.571,piano,piano,0,1,bass ch oh piano
+7KA,56250.0,piano,bass,1,1,bass ch oh
+7KA,56250.0,piano,piano,0,0,bass ch oh
+7KA,56785.714,piano,bass,1,1,bass ch oh piano snare
+7KA,56785.714,piano,piano,0,1,bass ch oh piano snare
+7KA,57107.143,piano,bass,1,1,bass ch
+7KA,57107.143,piano,piano,0,0,bass ch
+7KA,57428.571,piano,bass,1,1,bass ch kick
+7KA,57428.571,piano,piano,0,0,bass ch kick
+7KA,57750.0,piano,bass,1,1,bass ch
+7KA,57750.0,piano,piano,0,0,bass ch
+7KA,58071.429,piano,bass,1,1,bass ch kick oh
+7KA,58071.429,piano,piano,0,0,bass ch kick oh
+7KA,58178.571,piano,bass,1,1,bass oh
+7KA,58178.571,piano,piano,0,0,bass oh
+7KA,58285.714,piano,bass,1,0,kick
+7KA,58285.714,piano,piano,0,0,kick
+7KA,58714.286,piano,bass,1,1,bass kick
+7KA,58714.286,piano,piano,0,0,bass kick
+7KA,59035.714,piano,bass,1,1,bass ch
+7KA,59035.714,piano,piano,0,0,bass ch
+7KA,59357.143,piano,bass,1,1,bass ch oh piano
+7KA,59357.143,piano,piano,0,1,bass ch oh piano
+7KA,59678.571,piano,bass,1,1,bass ch oh
+7KA,59678.571,piano,piano,0,0,bass ch oh
+7KA,60214.286,piano,bass,1,1,bass ch oh piano
+7KA,60214.286,piano,piano,0,1,bass ch oh piano
+7KA,60535.714,piano,bass,1,1,bass ch
+7KA,60535.714,piano,piano,0,0,bass ch
+7KA,60857.143,piano,bass,1,1,bass ch kick
+7KA,60857.143,piano,piano,0,0,bass ch kick
+7KA,61178.571,piano,bass,1,1,bass ch
+7KA,61178.571,piano,piano,0,0,bass ch
+7KA,61500.0,piano,bass,1,1,bass ch kick oh
+7KA,61500.0,piano,piano,0,0,bass ch kick oh
+7KA,61607.143,piano,bass,1,1,bass ch oh piano
+7KA,61607.143,piano,piano,0,1,bass ch oh piano
+7KA,61714.286,piano,bass,1,0,ch kick piano
+7KA,61714.286,piano,piano,0,1,ch kick piano
+7KA,62142.857,piano,bass,1,1,bass ch kick
+7KA,62142.857,piano,piano,0,0,bass ch kick
+7KA,62464.286,piano,bass,1,1,bass
+7KA,62464.286,piano,piano,0,0,bass
+7KA,62785.714,piano,bass,1,1,bass ch oh piano
+7KA,62785.714,piano,piano,0,1,bass ch oh piano
+7KA,63107.143,piano,bass,1,1,bass ch oh
+7KA,63107.143,piano,piano,0,0,bass ch oh
+7KA,63642.857,piano,bass,1,1,bass ch oh piano
+7KA,63642.857,piano,piano,0,1,bass ch oh piano
+7KA,63964.286,piano,bass,1,1,bass ch
+7KA,63964.286,piano,piano,0,0,bass ch
+7KA,64285.714,piano,bass,1,1,bass ch kick
+7KA,64285.714,piano,piano,0,0,bass ch kick
+7KA,64607.143,piano,bass,1,1,bass ch
+7KA,64607.143,piano,piano,0,0,bass ch
+7KA,64928.571,piano,bass,1,1,bass ch kick oh piano
+7KA,64928.571,piano,piano,0,1,bass ch kick oh piano
+7KA,65035.714,piano,bass,1,1,bass oh
+7KA,65035.714,piano,piano,0,0,bass oh
+7KA,65142.857,piano,bass,1,1,bass kick piano
+7KA,65142.857,piano,piano,0,1,bass kick piano
+7KA,65571.429,piano,bass,1,1,bass ch kick
+7KA,65571.429,piano,piano,0,0,bass ch kick
+7KA,65892.857,piano,bass,1,1,bass
+7KA,65892.857,piano,piano,0,0,bass
+7KA,66214.286,piano,bass,1,1,bass ch oh
+7KA,66214.286,piano,piano,0,0,bass ch oh
+7KA,66535.714,piano,bass,1,1,bass ch oh
+7KA,66535.714,piano,piano,0,0,bass ch oh
+7KA,67071.429,piano,bass,1,1,bass ch oh
+7KA,67071.429,piano,piano,0,0,bass ch oh
+7KA,67392.857,piano,bass,1,1,bass
+7KA,67392.857,piano,piano,0,0,bass
+7KA,67714.286,piano,bass,1,1,bass ch kick
+7KA,67714.286,piano,piano,0,0,bass ch kick
+7KA,68035.714,piano,bass,1,1,bass
+7KA,68035.714,piano,piano,0,0,bass
+7KA,68357.143,piano,bass,1,1,bass ch kick oh snare
+7KA,68357.143,piano,piano,0,0,bass ch kick oh snare
+7KA,68464.286,piano,bass,1,0,oh snare
+7KA,68464.286,piano,piano,0,0,oh snare

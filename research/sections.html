@@ -1,0 +1,94 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First Time · 段落对照</title>
+<style>
+body{background:#101923;color:#ecf2f6;max-width:710px;margin:9vh auto;padding:0 20px;font:16px/1.7 system-ui}
+header,small{color:#8ee6cb;letter-spacing:.08em}p{color:#bbcbd8}
+button,select,input{font:inherit;padding:10px 16px;background:#243547;color:inherit;border:1px solid #486175;border-radius:9px;margin:6px 8px 6px 0}
+button{cursor:pointer}button:hover{border-color:#8ee6cb}button:disabled{opacity:.45}
+#next{background:#8ee6cb;color:#101923}canvas{width:100%;background:#192636;border-radius:9px}
+label{display:block;margin:15px 0}article{padding:12px 0;border-bottom:1px solid #385160}
+</style>
+<header>DJ AE　 /　 FIRST TIME　　 7K　 ·　 段落对照</header>
+<main></main>
+<script>
+const data=/*DATA*/null
+const app=document.querySelector('main'), audio=new Audio(), log=[]
+const coin=()=>Math.random()<.5
+let frame
+function draw(times){
+  const c=document.querySelector('canvas'), g=c.getContext('2d'), t=audio.currentTime
+  g.clearRect(0,0,900,110)
+  g.fillStyle='#eef3f8'
+  g.fillRect(149,10,2,90)
+  g.fillStyle='#f6bf76'
+  g.fillRect(150+(data.change-t)*265,0,3,110)
+  g.fillStyle='#8ee6cb'
+  for(const s of times)g.fillRect(146+(s-t)*265,34,8,42)
+  if(!audio.paused)frame=requestAnimationFrame(()=>draw(times))
+}
+function show(){
+  cancelAnimationFrame(frame)
+  const i=log.length, tail=!data.bass && i===data.trials.length
+  const total=data.trials.length+(data.bass?0:1)
+  if(i===total)return finish()
+  const trial=data.trials[i], order=tail?['sparse','dense']:['a','b']
+  if(coin())order.reverse()
+  const x=coin()?0:1, played=new Set()
+  const labels=tail?['A','B']:['A','B','X']
+  app.innerHTML=`<h2>${tail?'尾奏想继续打，还是留白？':'哪段和 X 相同？'}　${i+1} / ${total}</h2>
+  <p>${tail?'两次播放使用同一段音乐。绿色短线经过白线时表示按键，橙线标记尾奏开始。请根据前两小节的负荷，选择你更想演奏的版本。只比较节奏，不指定键位。':'请听完 A、B 和 X，可重复播放。X 是前两段中的一段。提交后才会展示被移除的声音。'}</p>
+  ${tail?'<canvas width="900" height="110"></canvas>':''}
+  ${labels.map(l=>'<button>▶　'+l+'</button>').join('')}<small></small>
+  <form><label>${tail?'演奏偏好':'X 与哪段相同'}　<select required><option value="">请选择</option><option>A</option><option>B</option>${tail?'<option>平局</option>':''}<option>不确定</option></select></label>
+  <label>理由（选填） <input maxlength="200"></label>
+  <button id="next" disabled>${tail?'查看对照':'提交并继续'} →</button></form>`
+  const status=app.querySelector('small'), next=app.querySelector('#next')
+  app.querySelectorAll('button:not(#next)').forEach((b,j)=>b.onclick=()=>{
+    cancelAnimationFrame(frame)
+    const key=order[j===2?x:j]
+    audio.src=tail?'tail.wav':(trial.key??trial.bar)+key+'.wav'
+    status.textContent='正在播放 '+labels[j]
+    audio.onended=()=>{
+      played.add(j);next.disabled=played.size!==labels.length
+      status.textContent='已听完 '+Array.from(played,k=>labels[k]).join('、')
+    }
+    audio.onplaying=()=>{if(tail){cancelAnimationFrame(frame);draw(data[key])}}
+    audio.play().catch(e=>{if(e.name!=='AbortError')status.textContent='播放失败，请检查本地 WAV 文件'})
+  })
+  app.querySelector('form').onsubmit=e=>{
+    e.preventDefault();audio.pause()
+    log.push({bar:tail?49:trial.bar,piano:trial?.piano,key:trial?.key,order,answer:tail?null:'AB'[x],choice:app.querySelector('select').value,reason:app.querySelector('input').value})
+    show()
+  }
+}
+function finish(){
+  app.innerHTML='<h2>对照结果</h2><p>ABX 题只检验能否听出差异。可回听被移除的声音。</p><button>导出 JSON</button>'
+  app.querySelector('button').onclick=()=>{
+    const a=document.createElement('a')
+    a.href=URL.createObjectURL(new Blob([JSON.stringify({study:data.bass?'bass-v1':'sections-v1',log},null,2)],{type:'application/json'}))
+    a.download='sections-'+Date.now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)
+  }
+  for(const r of log){
+    const el=document.createElement('article')
+    el.textContent='#'+r.bar+'　选择 '+r.choice+'　'+(r.answer?'X = '+r.answer+(r.piano?(r.piano==='with'?'　有钢琴':'　无钢琴')+'　含目标低音 ':'　完整混音 ')+'AB'[r.order.indexOf('a')]:'原谱留白版 '+'AB'[r.order.indexOf('sparse')])+'　'
+    if(r.answer){
+      const b=document.createElement('button');b.textContent='▶ 被移除的声音'
+      b.onclick=()=>{audio.onplaying=audio.onended=null;audio.src=(r.key??r.bar)+'s.wav';audio.play()}
+      el.append(b)
+    }
+    app.append(el)
+  }
+}
+if(data){
+  if(data.bass){
+    for(let i=data.trials.length-1;i>0;i--){
+      const j=Math.floor(Math.random()*(i+1))
+      ;[data.trials[i],data.trials[j]]=[data.trials[j],data.trials[i]]
+    }
+  }
+  show()
+}
+else app.textContent='请打开生成后的 index.html'
+</script></html>
+

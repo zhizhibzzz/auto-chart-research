@@ -1,0 +1,237 @@
+{
+  "total": 5709,
+  "both": 3856,
+  "empty": 0,
+  "main": {
+    "before": 31,
+    "possible": 382,
+    "after": 29,
+    "covered": 324,
+    "unique": 287,
+    "charts": 7,
+    "metrics": [
+      {
+        "method": "strength",
+        "score": "1493/2871",
+        "tie": "0",
+        "strict": "2503/19140",
+        "dedup": "21/41",
+        "single": "2539/3856",
+        "dedup_strict": "40/287"
+      },
+      {
+        "method": "bridge",
+        "score": "3743/6380",
+        "tie": "5111/14355",
+        "strict": "98/2871",
+        "dedup": "21/41",
+        "single": "4315/7712",
+        "dedup_strict": "9/287"
+      },
+      {
+        "method": "mix",
+        "score": "8431/14355",
+        "tie": "0",
+        "strict": "7729/57420",
+        "dedup": "150/287",
+        "single": "2579/3856",
+        "dedup_strict": "43/287"
+      },
+      {
+        "method": "fixed",
+        "score": "1/2",
+        "tie": "1",
+        "strict": "0",
+        "dedup": "1/2",
+        "single": "3519/3856",
+        "dedup_strict": "0"
+      },
+      {
+        "method": "solo",
+        "score": "2483/4785",
+        "tie": "1019/9570",
+        "strict": "10/87",
+        "dedup": "283/574",
+        "single": "3593/7712",
+        "dedup_strict": "13/287"
+      },
+      {
+        "method": "all",
+        "score": "1759/3190",
+        "tie": "119/3190",
+        "strict": "1/58",
+        "dedup": "146/287",
+        "single": "695/964",
+        "dedup_strict": "2/287"
+      },
+      {
+        "method": "stack",
+        "score": "29233/57420",
+        "tie": "1181/28710",
+        "strict": "1/58",
+        "dedup": "131/287",
+        "single": "1411/1928",
+        "dedup_strict": "2/287"
+      },
+      {
+        "method": "past",
+        "score": "27133/57420",
+        "tie": "125/638",
+        "strict": "1169/9570",
+        "dedup": "156/287",
+        "single": "3533/7712",
+        "dedup_strict": "17/287"
+      },
+      {
+        "method": "future",
+        "score": "20189/38280",
+        "tie": "7033/57420",
+        "strict": "334/4785",
+        "dedup": "39/82",
+        "single": "3697/7712",
+        "dedup_strict": "20/287"
+      },
+      {
+        "method": "raw",
+        "score": "6425/11484",
+        "tie": "2029/5742",
+        "strict": "3/116",
+        "dedup": "158/287",
+        "single": "2705/7712",
+        "dedup_strict": "5/287"
+      },
+      {
+        "method": "density",
+        "score": "63841/114840",
+        "tie": "49/116",
+        "strict": "41/1914",
+        "dedup": "297/574",
+        "single": "1693/3856",
+        "dedup_strict": "10/287"
+      }
+    ]
+  },
+  "broad": {
+    "before": 12,
+    "possible": 1602,
+    "after": 12,
+    "covered": 1283,
+    "unique": 985,
+    "charts": 8,
+    "metrics": [
+      {
+        "method": "strength",
+        "score": "173554019/329491008",
+        "tie": "0",
+        "strict": "525279917/2588857920",
+        "dedup": "552/985",
+        "single": "2539/3856",
+        "dedup_strict": "157/985"
+      },
+      {
+        "method": "bridge",
+        "score": "8578419107/18122005440",
+        "tie": "105649057/566312670",
+        "strict": "19810387/323607240",
+        "dedup": "477/985",
+        "single": "4315/7712",
+        "dedup_strict": "41/985"
+      },
+      {
+        "method": "mix",
+        "score": "9851585503/18122005440",
+        "tie": "0",
+        "strict": "26306035/129442896",
+        "dedup": "109/197",
+        "single": "2579/3856",
+        "dedup_strict": "154/985"
+      },
+      {
+        "method": "fixed",
+        "score": "1/2",
+        "tie": "1",
+        "strict": "0",
+        "dedup": "1/2",
+        "single": "3519/3856",
+        "dedup_strict": "0"
+      },
+      {
+        "method": "solo",
+        "score": "4881267913/9061002720",
+        "tie": "29846053/533000160",
+        "strict": "8057911/68643960",
+        "dedup": "959/1970",
+        "single": "3593/7712",
+        "dedup_strict": "91/985"
+      },
+      {
+        "method": "all",
+        "score": "31730929/64721448",
+        "tie": "58189151/3020334240",
+        "strict": "1/24",
+        "dedup": "469/985",
+        "single": "695/964",
+        "dedup_strict": "1/197"
+      },
+      {
+        "method": "stack",
+        "score": "860045611/1725905280",
+        "tie": "594233407/18122005440",
+        "strict": "1/24",
+        "dedup": "452/985",
+        "single": "1411/1928",
+        "dedup_strict": "1/197"
+      },
+      {
+        "method": "past",
+        "score": "18269314213/36244010880",
+        "tie": "1812860953/18122005440",
+        "strict": "19857437/183050560",
+        "dedup": "477/985",
+        "single": "3533/7712",
+        "dedup_strict": "87/985"
+      },
+      {
+        "method": "future",
+        "score": "495491417/953789760",
+        "tie": "3564559/56631267",
+        "strict": "7031/78540",
+        "dedup": "189/394",
+        "single": "3697/7712",
+        "dedup_strict": "76/985"
+      },
+      {
+        "method": "raw",
+        "score": "6472232047/12081336960",
+        "tie": "145096019/517771584",
+        "strict": "62465383/755083560",
+        "dedup": "508/985",
+        "single": "2705/7712",
+        "dedup_strict": "46/985"
+      },
+      {
+        "method": "density",
+        "score": "19520213267/36244010880",
+        "tie": "2545438807/6040668480",
+        "strict": "449059/20734560",
+        "dedup": "1003/1970",
+        "single": "1693/3856",
+        "dedup_strict": "38/985"
+      }
+    ]
+  },
+  "wins": 2,
+  "checks": {
+    "chance": true,
+    "strength": false,
+    "all": false,
+    "stack": true,
+    "unique_chance": false,
+    "unique_strength": false,
+    "strict": false,
+    "dedup_strict": false,
+    "broad": true,
+    "wins": false
+  },
+  "primary_supported": false
+}

@@ -1,0 +1,13 @@
+method,area,total,points,violations,rate,per
+nested,all,20,323,20,1,323/20
+nested,edge,20,323,20,1,323/20
+nested,inner,0,0,0,,
+independent,all,20,326,20,1,163/10
+independent,edge,20,326,20,1,163/10
+independent,inner,0,0,0,,
+fixed,all,20,325,20,1,65/4
+fixed,edge,20,325,20,1,65/4
+fixed,inner,0,0,0,,
+flux,all,20,349,20,1,349/20
+flux,edge,20,349,20,1,349/20
+flux,inner,0,0,0,,

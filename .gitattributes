@@ -1,0 +1,6 @@
+# Preserve original byte streams for checksummed research sources and CSV tables.
+research/** -text
+experiments/** -text
+*.md text eol=lf
+experiments/**/plan.md -text
+*.sha256 -text

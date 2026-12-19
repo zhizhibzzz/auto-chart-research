@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First Time · 声部听辨</title>
+<style>
+body{background:#101923;color:#ebf1f6;font:16px/1.65 system-ui;margin:7vh auto;padding:0 20px;max-width:680px}
+header,small{color:#8ee6cb;letter-spacing:.08em}
+main{border-top:1px solid #385160;margin-top:20px}
+button,input,select{font:inherit;border:1px solid #486175;border-radius:9px;padding:10px 14px;color:inherit;background:#1b2b3b;margin:5px 6px 5px 0}
+button{cursor:pointer}button:hover{border-color:#8ee6cb}button:disabled{opacity:.45}
+.primary{background:#8ee6cb;color:#101923;font-weight:bold}
+input{width:100%;box-sizing:border-box}
+.track{background:#32465a;height:7px;position:relative;margin:24px 0}
+.track:after{content:"";position:absolute;left:66.6667%;top:-6px;height:19px;width:2px;background:white}
+#bar{height:100%;background:#8ee6cb;width:0}
+p{color:#bbcad8}label{display:block;margin-top:16px}article{border-bottom:1px solid #385160;padding:12px 0}
+</style>
+<header>DJ AE　 /　 FIRST TIME　　 7K</header>
+<main id="app"></main>
+<script>
+const data=/*DATA*/null
+const app=document.getElementById('app')
+function shuffle(a){
+  for(let i=a.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1))
+    ;[a[i],a[j]]=[a[j],a[i]]
+  }
+  return a
+}
+const trials=shuffle(data.trials)
+trials.forEach(t=>{shuffle(t.names);t.played=[]})
+const player=new Audio()
+let step=0
+function stop(){player.pause();player.onended=null;player.ontimeupdate=null}
+function play(key,t){
+  stop()
+  const bar=document.getElementById('bar')
+  bar.style.width='0%'
+  player.src='data:audio/wav;base64,'+data.clips[key]
+  if(key===t.mix)player.ontimeupdate=()=>bar.style.width=(100*player.currentTime/3)+'%'
+  player.onended=()=>{
+    if(!t.played.includes(key))t.played.push(key)
+    document.getElementById('next').disabled=step<6?!t.played.includes(t.mix):!t.names.every(n=>t.played.includes(n))
+  }
+  player.play().catch(e=>{if(e.name!=='AbortError')alert('播放失败，请使用支持 WAV 的浏览器')})
+}
+function show(){
+  stop()
+  if(step===12)return finish()
+  const t=trials[step%6], blind=step<6
+  const letters=['A','B','C']
+  const choices=letters.concat(['其他','留白','不确定']).map(x=>'<option>'+x+'</option>').join('')
+  app.innerHTML=`
+  <p>第 ${blind?1:2} 轮 / 2　 ·　 片段 ${step%6+1} / 6</p>
+  <h2>${blind?'白线处，你自然跟着什么声音？':'如果只放一个键，你会选哪个声音？'}</h2>
+  <p>每段 3 秒，白线标记第 2 秒的目标时刻。可重复播放。请先调低耳机音量。</p>
+  <button id="mix">▶　完整混音</button><div class="track"><div id="bar"></div></div>
+  <form>
+  ${blind?'<label>自由描述，听不清可填“不确定”<input required name="focus" maxlength="200" autocomplete="off"></label>':
+  `<p>请依次听完三个单音，再回听混音。字母顺序每题随机。</p>
+  ${letters.map((x,i)=>'<button type="button" data-i="'+i+'">▶　'+x+'</button>').join('')}
+  <label>在混音中能辨认出哪些声音？</label>
+  ${letters.concat(['均不确定']).map(x=>'<label style="display:inline"><input style="width:auto" type="checkbox" name="heard" value="'+x+'">'+x+'　</label>').join('')}
+  <label>采音选择　<select required name="pick"><option value="">请选择</option>${choices}</select></label>
+  <label>理由（选填）<input name="reason" maxlength="200"></label>`}
+  <p><small>${blind?'听完整段后可继续，第一轮不展示候选。':'听完所有单音后可继续。'}</small></p>
+  <button id="next" class="primary" disabled>${step===11?'查看对照':step===5?'进入第二轮':'下一题'}　→</button></form>`
+  document.getElementById('mix').onclick=()=>play(t.mix,t)
+  app.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>play(t.names[b.dataset.i],t))
+  app.querySelector('form').onsubmit=e=>{
+    e.preventDefault()
+    const f=new FormData(e.target)
+    if(blind){t.focus=f.get('focus').trim();if(!t.focus)return alert('请填写描述')}
+    else{
+      const heard=f.getAll('heard')
+      if(!heard.length||(heard.includes('均不确定')&&heard.length>1))return alert('请勾选可辨认的声音，或单选“均不确定”')
+      Object.assign(t,{heard,pick:f.get('pick'),reason:f.get('reason')})
+    }
+    step++;show()
+  }
+}
+function finish(){
+  app.innerHTML='<h2>听辨记录与谱面对照</h2><p>没有标准答案。记录仅保留在本页，关闭前请导出。</p><button class="primary">导出 JSON</button>'
+  app.querySelector('button').onclick=()=>{
+    const a=document.createElement('a')
+    a.href=URL.createObjectURL(new Blob([JSON.stringify({study:'first-time-7k-v1',trials},null,2)],{type:'application/json'}))
+    a.download='first-time-'+Date.now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)
+  }
+  for(const t of trials){
+    const letter=n=>'ABC'[t.names.indexOf(n)]
+    const el=document.createElement('article')
+    el.style.whiteSpace='pre-line'
+    el.textContent=`#${t.measure} · ${t.measure_fraction}　 NORMAL ${letter(t.normal_samples)} / HYPER ${letter(t.hyper_samples)}
+自由跟随　${t.focus}
+可辨认　${t.heard.join('、')}　 采音　${t.pick}　${t.reason}
+${t.names.map(n=>letter(n)+'　'+n).join('\n')}`
+    app.append(el)
+  }
+}
+if(data)show()
+else app.textContent='这是生成模板，请打开生成后的 first-time.html。'
+</script></html>
+

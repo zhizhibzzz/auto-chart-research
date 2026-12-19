@@ -1,0 +1,625 @@
+{
+  "1_conflict": {
+    "k": 1,
+    "strict": true,
+    "songs": [
+      {
+        "song": "muldjord:armygeddon",
+        "n": 1,
+        "status": {
+          "boundary": 2,
+          "weak": 65,
+          "conflict": 1,
+          "close": 2
+        },
+        "B": "1",
+        "median_ms": -43.16205476324217,
+        "positive": 0,
+        "negative": 1,
+        "wins": 1,
+        "ties": 0
+      },
+      {
+        "song": "muldjord:chaos_god",
+        "n": 0,
+        "status": {
+          "boundary": 2,
+          "silent": 2,
+          "weak": 61
+        },
+        "B": null,
+        "median_ms": null,
+        "positive": 0,
+        "negative": 0,
+        "wins": 0,
+        "ties": 0
+      },
+      {
+        "song": "muldjord:internal_degeneration",
+        "n": 1,
+        "status": {
+          "boundary": 1,
+          "weak": 83,
+          "close": 3,
+          "conflict": 1
+        },
+        "B": "1",
+        "median_ms": 30.32383030200117,
+        "positive": 1,
+        "negative": 0,
+        "wins": 1,
+        "ties": 0
+      },
+      {
+        "song": "muldjord:mutilated_mime",
+        "n": 2,
+        "status": {
+          "boundary": 1,
+          "weak": 65,
+          "conflict": 2,
+          "silent": 4
+        },
+        "B": "1",
+        "median_ms": -58.96434692572561,
+        "positive": 0,
+        "negative": 2,
+        "wins": 2,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:Escape from chaosland",
+        "n": 2,
+        "status": {
+          "boundary": 1,
+          "conflict": 2,
+          "close": 5,
+          "weak": 49
+        },
+        "B": "1",
+        "median_ms": 1.607785263145601,
+        "positive": 1,
+        "negative": 1,
+        "wins": 2,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:Feelings",
+        "n": 17,
+        "status": {
+          "boundary": 2,
+          "weak": 83,
+          "close": 12,
+          "conflict": 17
+        },
+        "B": "15/17",
+        "median_ms": 29.69793971986472,
+        "positive": 10,
+        "negative": 7,
+        "wins": 15,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:Metal madness",
+        "n": 1,
+        "status": {
+          "boundary": 1,
+          "weak": 37,
+          "conflict": 1,
+          "close": 2,
+          "silent": 3
+        },
+        "B": "1",
+        "median_ms": 198.29043058601295,
+        "positive": 1,
+        "negative": 0,
+        "wins": 1,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:War of freedom",
+        "n": 6,
+        "status": {
+          "boundary": 2,
+          "conflict": 6,
+          "weak": 42,
+          "silent": 1
+        },
+        "B": "5/6",
+        "median_ms": -57.85255631573581,
+        "positive": 2,
+        "negative": 4,
+        "wins": 5,
+        "ties": 0
+      }
+    ],
+    "blocks": 30,
+    "B": "685/714",
+    "authors": {
+      "sectoid": "379/408",
+      "muldjord": "1"
+    },
+    "leave": {
+      "muldjord:armygeddon": "583/612",
+      "muldjord:internal_degeneration": "583/612",
+      "muldjord:mutilated_mime": "583/612",
+      "sectoid:Escape from chaosland": "583/612",
+      "sectoid:Feelings": "35/36",
+      "sectoid:Metal madness": "583/612",
+      "sectoid:War of freedom": "50/51"
+    },
+    "pooled": "9/10",
+    "status": {
+      "boundary": 12,
+      "conflict": 30,
+      "close": 24,
+      "weak": 485,
+      "silent": 10
+    }
+  },
+  "1_all": {
+    "k": 1,
+    "strict": false,
+    "songs": [
+      {
+        "song": "muldjord:armygeddon",
+        "n": 3,
+        "status": {
+          "boundary": 2,
+          "weak": 65,
+          "conflict": 1,
+          "close": 2
+        },
+        "B": "1",
+        "median_ms": -24.700507044851673,
+        "positive": 0,
+        "negative": 3,
+        "wins": 3,
+        "ties": 0
+      },
+      {
+        "song": "muldjord:chaos_god",
+        "n": 0,
+        "status": {
+          "boundary": 2,
+          "silent": 2,
+          "weak": 61
+        },
+        "B": null,
+        "median_ms": null,
+        "positive": 0,
+        "negative": 0,
+        "wins": 0,
+        "ties": 0
+      },
+      {
+        "song": "muldjord:internal_degeneration",
+        "n": 4,
+        "status": {
+          "boundary": 1,
+          "weak": 83,
+          "close": 3,
+          "conflict": 1
+        },
+        "B": "1",
+        "median_ms": 24.324117534102847,
+        "positive": 4,
+        "negative": 0,
+        "wins": 4,
+        "ties": 0
+      },
+      {
+        "song": "muldjord:mutilated_mime",
+        "n": 2,
+        "status": {
+          "boundary": 1,
+          "weak": 65,
+          "conflict": 2,
+          "silent": 4
+        },
+        "B": "1",
+        "median_ms": -58.96434692572561,
+        "positive": 0,
+        "negative": 2,
+        "wins": 2,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:Escape from chaosland",
+        "n": 7,
+        "status": {
+          "boundary": 1,
+          "conflict": 2,
+          "close": 5,
+          "weak": 49
+        },
+        "B": "1",
+        "median_ms": -19.51386864328855,
+        "positive": 3,
+        "negative": 4,
+        "wins": 7,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:Feelings",
+        "n": 29,
+        "status": {
+          "boundary": 2,
+          "weak": 83,
+          "close": 12,
+          "conflict": 17
+        },
+        "B": "24/29",
+        "median_ms": 16.25382518064383,
+        "positive": 19,
+        "negative": 10,
+        "wins": 24,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:Metal madness",
+        "n": 3,
+        "status": {
+          "boundary": 1,
+          "weak": 37,
+          "conflict": 1,
+          "close": 2,
+          "silent": 3
+        },
+        "B": "1",
+        "median_ms": -5.814793146054039,
+        "positive": 1,
+        "negative": 2,
+        "wins": 3,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:War of freedom",
+        "n": 6,
+        "status": {
+          "boundary": 2,
+          "conflict": 6,
+          "weak": 42,
+          "silent": 1
+        },
+        "B": "5/6",
+        "median_ms": -57.85255631573581,
+        "positive": 2,
+        "negative": 4,
+        "wins": 5,
+        "ties": 0
+      }
+    ],
+    "blocks": 54,
+    "B": "1159/1218",
+    "authors": {
+      "sectoid": "637/696",
+      "muldjord": "1"
+    },
+    "leave": {
+      "muldjord:armygeddon": "985/1044",
+      "muldjord:internal_degeneration": "985/1044",
+      "muldjord:mutilated_mime": "985/1044",
+      "sectoid:Escape from chaosland": "985/1044",
+      "sectoid:Feelings": "35/36",
+      "sectoid:Metal madness": "985/1044",
+      "sectoid:War of freedom": "169/174"
+    },
+    "pooled": "8/9",
+    "status": {
+      "boundary": 12,
+      "conflict": 30,
+      "close": 24,
+      "weak": 485,
+      "silent": 10
+    }
+  },
+  "2_conflict": {
+    "k": 2,
+    "strict": true,
+    "songs": [
+      {
+        "song": "muldjord:armygeddon",
+        "n": 0,
+        "status": {
+          "boundary": 2,
+          "weak": 68
+        },
+        "B": null,
+        "median_ms": null,
+        "positive": 0,
+        "negative": 0,
+        "wins": 0,
+        "ties": 0
+      },
+      {
+        "song": "muldjord:chaos_god",
+        "n": 0,
+        "status": {
+          "boundary": 2,
+          "silent": 2,
+          "weak": 61
+        },
+        "B": null,
+        "median_ms": null,
+        "positive": 0,
+        "negative": 0,
+        "wins": 0,
+        "ties": 0
+      },
+      {
+        "song": "muldjord:internal_degeneration",
+        "n": 0,
+        "status": {
+          "boundary": 1,
+          "weak": 85,
+          "close": 2
+        },
+        "B": null,
+        "median_ms": null,
+        "positive": 0,
+        "negative": 0,
+        "wins": 0,
+        "ties": 0
+      },
+      {
+        "song": "muldjord:mutilated_mime",
+        "n": 0,
+        "status": {
+          "boundary": 1,
+          "weak": 66,
+          "silent": 4,
+          "close": 1
+        },
+        "B": null,
+        "median_ms": null,
+        "positive": 0,
+        "negative": 0,
+        "wins": 0,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:Escape from chaosland",
+        "n": 14,
+        "status": {
+          "boundary": 1,
+          "conflict": 14,
+          "close": 4,
+          "weak": 38
+        },
+        "B": "1",
+        "median_ms": 38.27815610881701,
+        "positive": 13,
+        "negative": 1,
+        "wins": 14,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:Feelings",
+        "n": 6,
+        "status": {
+          "boundary": 2,
+          "weak": 106,
+          "conflict": 6
+        },
+        "B": "5/6",
+        "median_ms": -3.076030777035501,
+        "positive": 3,
+        "negative": 3,
+        "wins": 5,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:Metal madness",
+        "n": 2,
+        "status": {
+          "boundary": 1,
+          "conflict": 2,
+          "weak": 38,
+          "silent": 3
+        },
+        "B": "1",
+        "median_ms": -15.712834180057481,
+        "positive": 1,
+        "negative": 1,
+        "wins": 2,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:War of freedom",
+        "n": 8,
+        "status": {
+          "boundary": 2,
+          "weak": 34,
+          "conflict": 8,
+          "close": 6,
+          "silent": 1
+        },
+        "B": "7/8",
+        "median_ms": 24.80794546355424,
+        "positive": 7,
+        "negative": 1,
+        "wins": 7,
+        "ties": 0
+      }
+    ],
+    "blocks": 30,
+    "B": "89/96",
+    "authors": {
+      "sectoid": "89/96",
+      "muldjord": null
+    },
+    "leave": {
+      "sectoid:Escape from chaosland": "65/72",
+      "sectoid:Feelings": "23/24",
+      "sectoid:Metal madness": "65/72",
+      "sectoid:War of freedom": "17/18"
+    },
+    "pooled": "14/15",
+    "status": {
+      "boundary": 12,
+      "conflict": 30,
+      "close": 13,
+      "weak": 496,
+      "silent": 10
+    }
+  },
+  "2_all": {
+    "k": 2,
+    "strict": false,
+    "songs": [
+      {
+        "song": "muldjord:armygeddon",
+        "n": 0,
+        "status": {
+          "boundary": 2,
+          "weak": 68
+        },
+        "B": null,
+        "median_ms": null,
+        "positive": 0,
+        "negative": 0,
+        "wins": 0,
+        "ties": 0
+      },
+      {
+        "song": "muldjord:chaos_god",
+        "n": 0,
+        "status": {
+          "boundary": 2,
+          "silent": 2,
+          "weak": 61
+        },
+        "B": null,
+        "median_ms": null,
+        "positive": 0,
+        "negative": 0,
+        "wins": 0,
+        "ties": 0
+      },
+      {
+        "song": "muldjord:internal_degeneration",
+        "n": 2,
+        "status": {
+          "boundary": 1,
+          "weak": 85,
+          "close": 2
+        },
+        "B": "1",
+        "median_ms": -4.747978667214211,
+        "positive": 0,
+        "negative": 2,
+        "wins": 2,
+        "ties": 0
+      },
+      {
+        "song": "muldjord:mutilated_mime",
+        "n": 1,
+        "status": {
+          "boundary": 1,
+          "weak": 66,
+          "silent": 4,
+          "close": 1
+        },
+        "B": "0",
+        "median_ms": -2.718053572208584,
+        "positive": 0,
+        "negative": 1,
+        "wins": 0,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:Escape from chaosland",
+        "n": 18,
+        "status": {
+          "boundary": 1,
+          "conflict": 14,
+          "close": 4,
+          "weak": 38
+        },
+        "B": "17/18",
+        "median_ms": 35.85171501318386,
+        "positive": 14,
+        "negative": 4,
+        "wins": 17,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:Feelings",
+        "n": 6,
+        "status": {
+          "boundary": 2,
+          "weak": 106,
+          "conflict": 6
+        },
+        "B": "5/6",
+        "median_ms": -3.076030777035501,
+        "positive": 3,
+        "negative": 3,
+        "wins": 5,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:Metal madness",
+        "n": 2,
+        "status": {
+          "boundary": 1,
+          "conflict": 2,
+          "weak": 38,
+          "silent": 3
+        },
+        "B": "1",
+        "median_ms": -15.712834180057481,
+        "positive": 1,
+        "negative": 1,
+        "wins": 2,
+        "ties": 0
+      },
+      {
+        "song": "sectoid:War of freedom",
+        "n": 14,
+        "status": {
+          "boundary": 2,
+          "weak": 34,
+          "conflict": 8,
+          "close": 6,
+          "silent": 1
+        },
+        "B": "11/14",
+        "median_ms": 18.168866520789663,
+        "positive": 11,
+        "negative": 3,
+        "wins": 11,
+        "ties": 0
+      }
+    ],
+    "blocks": 43,
+    "B": "575/756",
+    "authors": {
+      "sectoid": "449/504",
+      "muldjord": "1/2"
+    },
+    "leave": {
+      "muldjord:internal_degeneration": "449/630",
+      "muldjord:mutilated_mime": "115/126",
+      "sectoid:Escape from chaosland": "76/105",
+      "sectoid:Feelings": "47/63",
+      "sectoid:Metal madness": "449/630",
+      "sectoid:War of freedom": "34/45"
+    },
+    "pooled": "37/43",
+    "status": {
+      "boundary": 12,
+      "conflict": 30,
+      "close": 13,
+      "weak": 496,
+      "silent": 10
+    }
+  },
+  "tests": {
+    "coverage": false,
+    "rate": true,
+    "authors": true,
+    "leave": true
+  },
+  "primary_supported": false
+}

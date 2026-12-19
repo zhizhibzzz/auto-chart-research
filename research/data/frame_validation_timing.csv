@@ -1,0 +1,16 @@
+﻿song,split,base,method,reference,selected,covered25,hits25,f1_25,hits50,f1_50
+Metal madness,validation,72,flux,202,431,117,11,0.034755,117,0.369668
+Metal madness,validation,72,frame_sparse,202,431,117,27,0.085308,105,0.331754
+Metal madness,validation,72,frame,202,431,202,105,0.331754,114,0.36019
+Metal madness,validation,72,displaced_sparse,202,431,117,29,0.091627,100,0.315956
+Metal madness,validation,72,displaced,202,431,202,95,0.300158,110,0.347551
+Metal madness,validation,84,flux,379,431,226,16,0.039506,178,0.439506
+Metal madness,validation,84,frame_sparse,379,431,226,54,0.133333,186,0.459259
+Metal madness,validation,84,frame,379,431,379,163,0.402469,182,0.449383
+Metal madness,validation,84,displaced_sparse,379,431,226,48,0.118519,168,0.414815
+Metal madness,validation,84,displaced,379,431,379,144,0.355556,174,0.42963
+Metal madness,validation,96,flux,483,431,272,19,0.041575,243,0.531729
+Metal madness,validation,96,frame_sparse,483,431,272,67,0.146608,255,0.557987
+Metal madness,validation,96,frame,483,431,483,223,0.487965,248,0.54267
+Metal madness,validation,96,displaced_sparse,483,431,272,62,0.135667,227,0.496718
+Metal madness,validation,96,displaced,483,431,483,187,0.40919,229,0.501094

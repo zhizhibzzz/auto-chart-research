@@ -1,0 +1,145 @@
+{
+  "cases": 864,
+  "controls": 144,
+  "paired": {
+    "blind": {
+      "N": {
+        "P": "0",
+        "stable": 0
+      },
+      "base": {
+        "P": "0",
+        "stable": 0
+      },
+      "once": {
+        "P": "0",
+        "stable": 0
+      },
+      "repeat": {
+        "P": "0",
+        "stable": 0
+      },
+      "uniform": {
+        "P": "0",
+        "stable": 0
+      }
+    },
+    "bridge": {
+      "N": {
+        "P": "0",
+        "stable": 0
+      },
+      "base": {
+        "P": "89/360",
+        "stable": 8
+      },
+      "once": {
+        "P": "37/60",
+        "stable": 32
+      },
+      "repeat": {
+        "P": "43/60",
+        "stable": 37
+      },
+      "uniform": {
+        "P": "89/120",
+        "stable": 39
+      }
+    },
+    "clear": {
+      "N": {
+        "P": "1",
+        "stable": 60
+      },
+      "base": {
+        "P": "1",
+        "stable": 60
+      },
+      "once": {
+        "P": "101/120",
+        "stable": 42
+      },
+      "repeat": {
+        "P": "1",
+        "stable": 60
+      },
+      "uniform": {
+        "P": "19/20",
+        "stable": 54
+      }
+    }
+  },
+  "primary_supported": false,
+  "recorded": {
+    "N": {
+      "D": "325/648",
+      "U": "455/648",
+      "complete": "1/18",
+      "gain": "1/60",
+      "loss": "323/6480",
+      "probe": "1067/2160",
+      "recovery": "1391/3240",
+      "risk": "1/6"
+    },
+    "base": {
+      "D": "77/144",
+      "U": "455/648",
+      "complete": "1/18",
+      "gain": "0",
+      "loss": "0",
+      "probe": "7/12",
+      "recovery": "53/120",
+      "risk": "7/36"
+    },
+    "once": {
+      "D": "5/12",
+      "U": "455/648",
+      "complete": "1/36",
+      "gain": "1/24",
+      "loss": "23/144",
+      "probe": "11/24",
+      "recovery": "61/180",
+      "risk": "13/36"
+    },
+    "repeat": {
+      "D": "179/324",
+      "U": "455/648",
+      "complete": "1/18",
+      "gain": "35/1296",
+      "loss": "1/108",
+      "probe": "5/8",
+      "recovery": "182/405",
+      "risk": "5/36"
+    },
+    "uniform": {
+      "D": "1141/2160",
+      "U": "455/648",
+      "complete": "1/18",
+      "gain": "1/54",
+      "loss": "1/40",
+      "probe": "7/12",
+      "recovery": "53/120",
+      "risk": "1/6"
+    }
+  },
+  "tests": {
+    "1.P_base": true,
+    "1.P_uniform": false,
+    "1.crossing": true,
+    "1.return": true,
+    "1.stable": true,
+    "2.clear": true,
+    "2.recovery": true,
+    "3.D": true,
+    "3.complete": true,
+    "3.crossing": true,
+    "3.return": true,
+    "3.risk": true,
+    "4.static0": true,
+    "4.static6": true,
+    "4.varying0": false,
+    "4.varying6": true,
+    "5.blind": true,
+    "5.controls": true
+  }
+}

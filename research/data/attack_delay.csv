@@ -1,0 +1,14 @@
+﻿song,source,split,reference,usable,p10,median,p90,early,late
+synthetic,click,control,100,100,-6.263,-4.32,-2.388,0,0
+synthetic,noise,control,100,100,-4.401,-2.234,-0.247,0,0
+synthetic,tone,control,100,100,-5.909,-3.912,-1.925,0,0
+synthetic,ramp,control,100,100,-4.401,-2.415,-0.429,0,0
+Escape from chaosland,mix,train,806,806,-38.738,26.229,33.499,111,524
+Escape from chaosland,guitar,train,806,806,-41.041,22.332,48.387,148,379
+Escape from chaosland,backing,train,806,806,-42.114,25.619,30.381,113,472
+Feelings,mix,train,591,590,-20.913,27.631,37.088,54,370
+Feelings,guitar,train,591,590,-32.152,20.253,43.435,75,216
+Feelings,backing,train,591,590,-40.273,27.885,38.152,98,341
+Metal madness,mix,validation,483,483,-15.0,40.0,40.0,38,340
+Metal madness,guitar,validation,483,483,-30.0,5.0,35.0,66,102
+Metal madness,backing,validation,483,483,-25.0,40.0,40.0,48,357

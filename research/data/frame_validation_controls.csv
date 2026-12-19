@@ -1,0 +1,5 @@
+﻿song,split,method,source,selected,mean_drop,reduced,retained25,hits25,hits50
+Metal madness,validation,frame,no_guitar,431,-0.096353,94,360,225,241
+Metal madness,validation,displaced,no_guitar,431,-0.059691,121,304,200,223
+Metal madness,validation,frame,no_backing,431,0.552624,410,102,191,299
+Metal madness,validation,displaced,no_backing,431,0.321909,380,127,184,310

@@ -1,0 +1,160 @@
+﻿pack,chart,title,player,level,status,events,playable,playable_times,mixed_times,bgm_at_playable,samples,dual_role_samples,dual_role_playable,trials,chance,frequency,prior,local
+2011/0C-persephone.zip,0C-persephone-dp.bms,Persephone,3,1,too_few,,,,,,,,,,,,,
+2011/0C-persephone.zip,0C-persephone-sp.bms,Persephone,1,1,too_few,,,,,,,,,,,,,
+2011/0n14oc.zip,0n14oc.bme,0n14,3,12,include,2125,1645,762,364,480,27,2,163,145,64.333333333,0,64.333333333,64.333333333
+2011/19walls_14oc.zip,19walls_14oc.bme,Nineteen Walls (Fourteen Walls),3,12,include,4524,2224,985,742,2005,56,31,2151,301,125.461111111,27.0,160.0,165.0
+2011/6-LU-topless_dpoc.zip,6-LU-topless_dpoc.bms,topless (DP),3,9,include,970,828,495,102,120,38,0,0,24,12.0,9.0,19.0,19.0
+2011/BEPEN_ex_oc.zip,03-BEPEN_dpex14_oc.bme,BEPEN,3,12,include,3417,1654,773,749,1548,51,20,897,261,100.283333333,111.0,168.0,219.0
+2011/BEPEN_ex_oc.zip,04-BEPEN_spex7k_oc.bme,BEPEN,1,12,include,3457,1187,657,635,1773,51,13,547,269,79.228571429,92.0,211.0,229.0
+2011/Hardcore_dpoc.zip,Hardcore_dpoc.bme,God In Love -Hardcore remix- (14),3,12,include,3985,3010,1422,709,809,68,30,1478,294,144.0,19.0,263.0,263.0
+2011/IIDX-JOLDERdph.zip,IIDX-JOLDER [DP HYPER].bme,IIDX (JOLDER MIX) -DP HYPER-,3,0,include,2390,1429,893,613,877,42,15,516,296,131.166666667,119.0,239.0,230.0
+2011/MSDOS.SYS.zip,MSDOS.SYS.BMS,HIMEM.SYS (10KEYS),3,0,too_few,,,,,,,,,,,,,
+2011/SPRPSG_14oc.zip,SPRPSG_14oc.BME,SPRING PASSAGE (14),3,5,include,779,299,264,142,223,37,2,16,122,52.083333333,38.0,115.0,115.0
+2011/Spectrum_14practice_oc.zip,Spectrum_14ù√ÅKoc.bme,"Spectrum[14key,練習]",3,12,include,2688,1224,828,560,1460,71,38,441,267,92.883333333,69.0,69.0,70.0
+2011/_kaeru_14_oc.zip,_kaeru_14_oc.bme,ウサギの為に鐘は鳴る (14),3,10,include,1109,437,321,239,462,114,12,123,148,58.033333333,6.5,33.5,38.0
+2011/_lr_gbdnb_mnml_10oc.zip,_lr_gbdnb_mnml_10oc.bms,GB DNB minimix (DP),3,8,include,1065,457,354,295,418,24,5,154,224,104.833333333,1.0,223.0,224.0
+2011/_yfo_14oc.zip,_yfo_14oc.bme,Ya fooL (Fool oN),3,11,too_few,,,,,,,,,,,,,
+2011/acta14oc.zip,acta14oc.bme,acta (14),3,0,include,1158,204,180,112,314,42,2,20,91,35.906746032,2.0,84.0,84.0
+2011/ape_tope_14oc.zip,ape_tope_10oc.bms,Apetope (10),3,5,include,3403,435,353,328,1800,92,46,297,246,51.070651571,2.0,129.0,148.0
+2011/ape_tope_14oc.zip,ape_tope_14oc.bme,Apetope (14),3,12,include,3403,1337,543,437,1606,92,56,894,136,47.321825397,0,86.0,62.0
+2011/ape_tope_14oc.zip,ape_tope_h10oc.bms,Apetope (10 Hard),3,8,include,3403,900,526,470,1965,92,58,854,235,71.668795094,4.0,128.0,124.0
+2011/armyshop-after_life_14_oc.zip,armyshop-after_life_14_oc.bme,Afterlife (omegaI inspired),3,12,include,1641,1389,1061,159,219,42,7,282,52,25.833333333,41.0,26.0,25.0
+2011/atm_meta_competencies_nest_in_oc.zip,atm_meta_competencies_nest_in_oc/2_atm_meta_competencies_nest_in_dp_oc.bms,Meta Competencies Nest In (EASY),1,2,long,,,,,,,,,,,,,
+2011/atm_meta_competencies_nest_in_oc.zip,atm_meta_competencies_nest_in_oc/2_atm_meta_competencies_nest_in_oc.bms,Meta Competencies Nest In (EASY),3,3,long,,,,,,,,,,,,,
+2011/atm_meta_competencies_nest_in_oc.zip,atm_meta_competencies_nest_in_oc/7_atm_meta_competencies_nest_in_dp_oc.bms,Meta Competencies Nest In,3,7,long,,,,,,,,,,,,,
+2011/auston14hakkyooc.zip,auston14hakkyooc.bme,Auston (14hakkyooi),3,13,undef,,,,,,,,,,,,,
+2011/blast_spl_oc.zip,_spl_oc.bme,BLAST [SPLight],1,5,include,2327,429,335,327,820,248,33,389,239,85.730952381,94.0,43.5,64.0
+2011/breakthebeat01_oca.zip,01_oca.bms,BREAK THE BEAT (A),1,9,include,2005,1025,737,569,898,31,20,643,336,137.283333333,89.0,246.0,263.0
+2011/code_desertdpex_oc.zip,code_desertdpex_oc.bme,code : Desert (EX14),3,12,include,2436,1212,733,560,983,128,11,94,265,108.116666667,4.0,253.0,248.0
+2011/dande-10oc.zip,dande-10oc.bms,ダンディシズム d(十)b,3,7,undef,,,,,,,,,,,,,
+2011/discombobulate_10oc.zip,discombobulate_10oc.bms,Discombobulate (10),3,5,include,3878,471,397,386,1357,63,27,267,312,83.290873016,0,203.0,228.0
+2011/dou_eOp10_05_c14oc.zip,dou_eOp10_05_c14oc.bme,12の練習曲 作品10　第5番 変ト長調,3,13,too_few,,,,,,,,,,,,,
+2011/dpEXIT.zip,dpEXIT.bme,EXIT,3,13,include,1609,1487,598,60,100,53,6,24,18,7.066666667,18.0,18.0,18.0
+2011/dq4_4s_14.zip,dq4_4s_14/dq4_4s_14aoc.bme,ドラゴンクエストⅣ　～４章～ (14ANOTHER),3,10,include,1010,681,587,256,292,111,2,3,190,89.0,152.0,152.0,152.0
+2011/dq4_4s_14.zip,dq4_4s_14/dq4_4s_14oc.bme,ドラゴンクエストⅣ　～４章～ (14),3,10,include,650,425,331,192,204,111,2,3,126,61.0,88.0,88.0,88.0
+2011/edit_anotherdpoc.zip,edit_anotherdpoc.bms,T-EDIT (A),3,10,include,2829,1290,786,474,1349,93,70,1264,143,52.516666667,67.0,70.0,64.0
+2011/epdpdoc.zip,epdpdoc.bms,empire of the steam,3,11,include,1455,1196,624,192,249,27,9,388,72,33.666666667,57.0,58.0,58.0
+2011/euthanasia_14oc.zip,euthanasia_14oc.bme,euthanasia,3,12,include,1186,976,594,104,158,163,16,235,45,21.666666667,9.0,13.0,7.5
+2011/fuckingumocneta.zip,ocneta.bme,ファッキンガムパレス (THE DUEL),3,0.5,include,400,100,96,79,172,10,3,6,78,25.65,40.0,74.0,76.0
+2011/genie_10oc.zip,genie_10oc.bms,Genie in a bottle,3,7,too_few,,,,,,,,,,,,,
+2011/hgu_dp_oc.zip,hgu_dp_oc.bme,dark trandilizer (14),3,12,include,2864,1547,751,562,1196,35,23,1284,158,70.7,1.0,26.0,38.0
+2011/hirazaka14oc.zip,hirazaka14oc.bme,黄泉比良坂 (14),3,11,include,1177,901,515,163,247,73,14,441,34,16.25,19.0,25.0,29.0
+2011/imperi_14l_oc.zip,imperi_14l_oc.bme,Imperishable Night 2006 (DP LIGHT),3,4,undef,,,,,,,,,,,,,
+2011/imperi_14l_oc.zip,imperi_14n_oc.bme,Imperishable Night 2006 (DP NORMAL),3,7,undef,,,,,,,,,,,,,
+2011/j_s14oc.zip,j_s14oc.bme,Joy and Sorrow (14),3,12,include,985,915,631,47,69,32,5,136,39,17.2,4.0,4.0,4.0
+2011/littlehearts_rendadp.zip,littlehearts_rendadp.bme,★LittlE KenshoEn★ (DP HYPER),3,13,include,3989,2313,1408,872,1645,175,38,1687,314,119.066666667,148.0,42.0,58.0
+2011/lofig_14oc.zip,lofig_14oc.bme,Lo-Fi Groove (FULL ON),3,13,too_few,,,,,,,,,,,,,
+2011/majestik_oc.zip,majestik_14oc.bme,majestika (14),3,11,include,1058,589,431,207,276,58,7,321,132,58.916666667,44.0,105.0,120.0
+2011/majestik_oc.zip,majestik_7oc.bme,majestika (7KEY),1,11,include,1058,516,404,202,273,58,7,248,137,61.366666667,59.0,110.0,124.0
+2011/mind14_oc.zip,mind14_oc.bme,精神圧-sei-sin-atu- (14),3,10,include,2693,1228,906,605,1247,91,11,226,422,147.35,172.0,344.0,284.0
+2011/musicofcircle_10oc.zip,musicofcircle_10oc.bms,円形の音楽 (10),3,8,include,3573,1332,765,745,2195,42,8,57,193,65.567857143,1.0,137.0,138.0
+2011/newweapon14oc.zip,14key_oc.bml,あなたは新しい武器を手に入れました (14),3,9,long,,,,,,,,,,,,,
+2011/noname_rhythm2_14_oc.zip,noname_rhythm2_14_oc.bme,ナモナキリズム(HQ)(lydian's rhythm) (14),3,12,include,4001,2062,801,598,1558,103,40,1592,156,42.880952381,31.0,117.0,104.5
+2011/polymerize14oc.zip,polymerize14oc.bme,polymerize (14),3,12,include,2441,2364,1032,73,77,45,9,142,0,0,0,0,0
+2011/press_14oc.zip,press_10oc.bms,PResS (10),3,5,long,,,,,,,,,,,,,
+2011/press_14oc.zip,press_14oc.bme,PResS (14),3,10,long,,,,,,,,,,,,,
+2011/quackdpoc.zip,quackdpoc.bms,,3,,too_few,,,,,,,,,,,,,
+2011/rnd_out14oc.zip,rnd_out14oc.bme,Out of your love(Exhaust mix) -DP ANOTHER-,3,13,long,,,,,,,,,,,,,
+2011/sila__kaleido14_oc.zip,sila__kaleido14_oc.bme,kaleidoscope (14),3,6,include,1828,394,340,321,725,90,4,12,285,93.738095238,28.0,257.0,232.0
+2011/sila__kaleido14_oc.zip,sila__kaleido14e_oc.bme,kaleidoscope (14easy),3,3,include,1728,155,155,149,433,86,3,9,149,42.396428571,30.0,129.0,132.0
+2011/sila__kaleido14_oc.zip,sila__kaleido7e_oc.bme,kaleidoscope (7easy),1,3,include,1728,155,155,149,433,86,3,9,149,42.396428571,30.0,129.0,132.0
+2011/sonic_playable_oc.zip,sonic_playable_oc.bme,SONiC NOizE Exprience:1X,1,0,long,,,,,,,,,,,,,
+2011/stepnap_dpoc.zip,stepnap_dpoc.bme,STEP NAP (14),3,8,long,,,,,,,,,,,,,
+2011/steps_14oc.zip,steps_14ezoc.bme,steps (14easy),3,3,include,2182,262,232,197,500,215,61,232,175,53.816666667,9.0,97.0,108.5
+2011/steps_14oc.zip,steps_14oc.bme,steps (14),3,10,include,2182,743,533,411,802,215,48,353,244,90.75,31.0,189.0,169.0
+2011/sugoikao.zip,(ü@ü@üïäDü@üï).bme,(　　°Д　°),3,6,include,438,173,172,87,160,8,0,0,86,33.416666667,86.0,86.0,86.0
+2011/sugoikao.zip,(ü@üïäD üï ).bme,(　°Д ° ),3,0,include,438,249,183,83,115,8,0,0,46,21.0,42.0,46.0,46.0
+2011/tacticalrhythm_14oc.zip,tacticalrhythm_14oc/tacticalrhythm_14oc.bme,Tactical Rhythm (14),3,12,include,1683,1319,799,211,346,160,19,626,74,29.416666667,35.0,39.0,43.0
+2011/theendoflife_14oc.zip,theendoflife_14oc/theendoflife_14oc.bme,The End of Life (14),3,12,long+undef,,,,,,,,,,,,,
+2011/wts14_oc.zip,WIDE TREAD SPACER (14KEYS)_oc.bme,WIDE TREAD SPACER (14),3,9,include,2625,1047,640,513,1164,67,19,628,284,92.102380952,14.0,173.0,182.0
+2011/xevious_dpkf_oc.zip,xevious_dpkf_oc.bme,ゼビウス嫌い (THE LAST),3,12,too_few,,,,,,,,,,,,,
+2011/xevious_dpkf_oc.zip,xevious_spkf_oc.bme,ゼビウス嫌い (THE LAST),1,12,too_few,,,,,,,,,,,,,
+2012/6-mentalhealz-techno-10oc.zip,6-mentalhealz-techno-10oc.bms,TECHNO,3,8,include,1845,890,548,361,855,79,8,658,170,60.091666667,75.0,103.0,89.0
+2013/oc_clutch.zip,oc_clutch.bme,clutch (LN),1,19,include,3796,1561,815,631,1826,758,301,867,167,56.619047619,36.0,72.0,68.0
+2019/gvendra_5oc.zip,gvendra_5oc.bms,G.V.Endra (rencq weedz),1,9,include,1690,649,583,263,488,67,33,343,223,87.65,70.5,188.0,211.0
+2020/_armytom_over_ the_ruin_10oc.zip,_armytom_over_ the_ruin_10oc.bms,OVER THE RUIN,3,8,long,,,,,,,,,,,,,
+dp2008/9_adamsystem_yildrim_10.zip,9_adamsystem_yildrim_dpm_oc.bms,YILDRIM (10K MANIAC),3,9,include,1976,1080,780,368,476,37,7,478,256,111.833333333,163.0,176.0,194.0
+dp2008/9_adamsystem_yildrim_10.zip,9_adamsystem_yildrim_dps_oc.bms,YILDRIM (10K STANDARD),3,7,include,1976,848,615,255,337,37,11,720,166,71.183333333,16.0,114.0,134.0
+dp2008/GOLDEN_FLOOR_dpoc.zip,GOLDEN_FLOOR_dpoc.bme,GOLDEN FLOOR (14KEYS),3,12,include,3968,2283,1055,746,1475,45,19,1487,334,135.133333333,0,290.0,265.0
+dp2008/GodInLove10Km_oc.zip,GodInLove(10Km)_oc.bms,God In Love -BMS edit- (10K MANIAC),3,3,include,4349,303,282,278,750,141,4,41,259,77.933333333,1.0,223.666666667,246.666666667
+dp2008/GodInLove10Km_oc.zip,GodInLove(10Ks)_oc.bms,God In Love -BMS edit- (10K STANDARD),3,1,include,4349,133,126,123,444,141,4,63,117,27.078571429,1.0,81.666666667,98.666666667
+dp2008/L_Satan14a.zip,L_Satan[dpa_oc].bml,Final of PuyoPuyo [DPA (TYPE OC)］,3,12,long,,,,,,,,,,,,,
+dp2008/__label14key_oc.zip,__label14key_oc.bme,label,3,12,include,3373,2805,1077,461,558,96,0,0,30,15.0,14.0,30.0,30.0
+dp2008/_wanchou_14oc.zip,_wanchou_14oc.bme,欲望☆うぉんちゅーせん！ [macho14],3,12,include,1830,1452,560,273,367,62,6,276,58,25.583333333,16.0,16.0,16.0
+dp2008/_wanchou_14oc.zip,_wanchou_kodyBGA14oc.bme,欲望☆うぉんちゅーせん！ [macho14],3,12,include,1830,1452,560,273,367,62,6,276,58,25.583333333,16.0,16.0,16.0
+dp2008/bb14.zip,bb14/bb_dpe_oc.bme,B-B (14KEYS NORMAL),3,1,include,1035,68,66,46,157,38,1,14,44,10.516666667,0.666666667,22.666666667,27.666666667
+dp2008/childDP.zip,child(DP).bme,Childhood (14KEYS),3,9,include,1171,579,477,210,337,60,24,155,168,71.0,39.5,164.0,159.0
+dp2008/darkmaniax10.zip,darkmaniax10/darkmix(dpB)_oc.bml,ダークシードMANIAX [DP BASIC],3,2,long,,,,,,,,,,,,,
+dp2008/darkmaniax10.zip,darkmaniax10/darkmix(dpS)_oc.bml,ダークシードMANIAX [DP STANDARD],3,5,long,,,,,,,,,,,,,
+dp2008/darkmaniax10.zip,darkmaniax10/darkseed(omake)01_10Koc.bms,ダークシード(おまけ） [10KEYS],3,0,too_few,,,,,,,,,,,,,
+dp2008/dss10.zip,dss10/dss_bms_10k_oc.bms,Dark Side Siren (A),3,9,undef,,,,,,,,,,,,,
+dp2008/emporfahren14.zip,emporfahren14/Emporfahren14_oc.bme,Emporfahren (bms edit) [14key],3,11,include,2875,2012,886,294,670,36,33,1652,90,29.116666667,0,65.0,69.0
+dp2008/fa_inada2_dp_oc.zip,fa_inada2_dp_oc.bml,稲田姫様に叱られるから (14KEYS),3,3,long,,,,,,,,,,,,,
+dp2008/gengaozo14.zip,gengaozo14/gengaozo_DPA_oc.bme,G e n g a o z o _ I I D X (A),3,12,include,7152,3207,1187,654,1858,132,98,2601,164,32.812698413,64.0,105.0,106.0
+dp2008/gengaozo14.zip,gengaozo14/gengaozo_DPH_oc.bme,G e n g a o z o _ I I D X (H),3,12,include,7152,3047,1660,1414,3824,132,94,1739,350,99.56468254,225.0,266.0,340.0
+dp2008/incomplace_14.zip,incomplace_14_oc.bml,incomplace (14keys),3,11,long,,,,,,,,,,,,,
+dp2008/nspr_7_14.zip,nspr_7_14/nspr_7kdpoc.bml,NEW SOUND PARADISE(tigerlily mix) -14KEYS LN-,3,7,long+undef,,,,,,,,,,,,,
+dp2008/nspr_7_14.zip,nspr_7_14/nspr_7koc.bme,NEW SOUND PARADISE(tigerlily mix) -7KEYS-,1,3,include,750,174,159,80,196,83,5,18,74,24.291269841,22.0,68.0,69.0
+dp2008/omega9zannen10.zip,omega9zannen10/zc_atomicsphere_9_omega_ix_oc10k.bms,OMEGA IX (10KEYS),3,9,include,1313,584,448,289,584,178,13,245,199,69.40952381,0,104.0,34.0
+dp2008/ph_dpa_oc.zip,ph_dpa_oc.bme,Sgt. (14KEYS ANOTHER),3,12,include,3144,1451,536,498,1086,44,18,1094,156,57.027380952,7.5,85.0,104.0
+dp2008/pneuma14ln.zip,pneuma/_pneuma_14keyH_oc.bml,pneuma -d.p.-,3,7,long,,,,,,,,,,,,,
+dp2008/pneuma14ln.zip,pneuma/_pneuma_14keyN_oc.bml,pneuma -d.p.n.-,3,3,long,,,,,,,,,,,,,
+dp2008/protogeneia10.zip,protogeneia/5_armytom_protogeneia_dp_oc.bms,PROTO GENEIA -DP TYPE OC-,3,6,include,3330,752,431,396,1876,66,12,263,180,47.378571429,6.0,161.0,120.0
+dp2008/rainydaysweet14.zip,rainydaysweet14/ff_14_oc.bme,rainy day sweet ++ [14jpstyle],3,11,include,2539,1269,487,365,1034,191,51,557,61,21.678968254,3.0,19.0,26.0
+dp2008/rainygraveyard14.zip,rainygraveyard14/rainy graveyard [DP ANOTHER].bme,rainy graveyard (DP ANOTHER),3,1,include,1863,99,95,94,402,126,2,4,90,19.687301587,0,71.0,54.0
+dp2008/rainygraveyard14.zip,rainygraveyard14/rainy graveyard [DP HYPER].bme,rainy graveyard (DP HYPER),3,1,include,1849,73,73,72,316,122,0,0,72,15.172222222,0,38.0,37.0
+dp2008/staywithme14.zip,staywithme14/pinky_staywithme_14_oc.bme,Stay with me (14key Hard BGA),3,11,include,1763,925,570,389,824,143,17,428,158,58.316666667,63.5,64.5,64.5
+dp2009/4_fen_readytogo_dp_oc.zip,4_fen_readytogo_dp_oc.bme,Ready to Go -14KEYS-,3,4,undef,,,,,,,,,,,,,
+dp2009/6_atm_cold_tribe_14_oc.zip,6_atm_cold_tribe_14_oc.bme,Cold Tribe (14),3,12,include,3523,1794,685,646,1386,72,23,957,157,69.65,3.0,131.0,135.0
+dp2009/D4DISDBDP_OC.zip,D4DISDBDP_OC.BME,I will dance 4 dis(remix)+ (14keys),3,6,include,319,253,226,38,47,26,0,0,30,13.5,23.0,30.0,30.0
+dp2009/Horizone14_dpoc.zip,Horizone14_dpoc.bme,Horizone (14),3,13,include,2357,2119,986,170,224,73,11,352,91,40.666666667,44.5,74.5,73.0
+dp2009/Messier333_14oc.zip,Messier 333(OC14).bme,Messier 333(OC14),3,12,include,4058,1736,1005,757,1322,183,77,1282,522,213.726190476,32.0,442.0,395.0
+dp2009/Sysplotbmp_dpoc.zip,Sysplotbmp_dpoc.bms,System Plot #1 (10K MANIAC),3,9,too_few,,,,,,,,,,,,,
+dp2009/d4dis7d_oc.zip,d4dis7d_oc.bme,I will dance 4 dis,3,4,too_few,,,,,,,,,,,,,
+dp2009/densi_14a_oc.zip,densi_14a_oc.bme,電子酒 [14KEYS ANOTHER],3,12,undef,,,,,,,,,,,,,
+dp2009/doppler_14_oc.zip,doppler_14_oc.bme,Doppler Effect (14),3,12,include,1727,1262,658,323,359,21,6,207,154,75.833333333,132.0,154.0,154.0
+dp2009/face_10key_oc.zip,face_10key_oc.bms,ヽ(´ω｀)ノヽ(*´ω｀* )ノ,3,5,long,,,,,,,,,,,,,
+dp2009/hf_dpoc.zip,hf_dpoc.bms,Haunted forest (10),3,2,include,567,79,79,67,138,40,3,37,67,24.9,3.0,47.0,51.5
+dp2009/hf_dpoc.zip,hfa_dpoc.bms,Haunted forest(Deep shadow mix) (10),3,7,include,651,437,335,92,183,39,2,122,65,26.216666667,2.0,57.5,59.0
+dp2009/neuron_deep_nb_14oc.zip,neuron_deep_nb_14oc.bme,NeuronTekno (style deep six) (14),3,13,include,1339,1200,533,98,129,46,5,35,21,10.0,20.0,21.0,21.0
+dp2009/nsad_10key_oc.zip,nsad_10keydpm_oc.bms,Nine Spot After Dark (10K MANIAC),3,8,undef,,,,,,,,,,,,,
+dp2009/nsad_10key_oc.zip,nsad_10keydps_oc.bms,Nine Spot After Dark (10K STANDARD),3,6,undef,,,,,,,,,,,,,
+dp2009/passive10_oc.zip,passive10_oc.bms,passive (10KEYS),3,6,include,473,415,376,54,54,20,0,0,50,25.0,44.0,50.0,50.0
+dp2009/radial_move_chrono_14oc.zip,radial_move_chrono_14oc.bme,Radial Move -Chrono Form- (14),3,13,long,,,,,,,,,,,,,
+dp2009/rnd_ayb_14oc.zip,rnd_ayb_14oc.bme,ALL YOUR BASE ARE BELONG TO US!!!,3,12,long,,,,,,,,,,,,,
+dp2009/world_devoid_dpoc.zip,21_dp_normal_oc.bme,world devoid of you (fairydust radio edit // DP Normal),3,4,include,3064,441,416,379,978,105,35,344,358,110.266666667,93.0,196.0,244.0
+dp2009/world_devoid_dpoc.zip,22_dp_hyper_oc.bme,world devoid of you (fairydust radio edit // DP Hyper),3,9,include,3064,1077,808,635,1250,105,39,758,423,153.9,114.0,250.0,265.0
+dp2009/world_devoid_dpoc.zip,23_dp_another_oc.bme,world devoid of you (fairydust radio edit // DP Another),3,12,include,3096,1888,1176,717,1059,106,51,1386,338,153.583333333,122.0,221.0,213.0
+dp2010/DLAlabel_dp_oc.zip,DLAlabel_dp_oc.bms,label,3,6,include,559,259,187,115,212,185,4,127,59,24.95952381,15.0,33.0,37.0
+dp2010/b2dp_oc.zip,b2dp_oc.bms,"LOCK,STOCK AND TWO SMOKING BARRELS",3,6,too_few,,,,,,,,,,,,,
+sp2007/cynic5k.zip,cynic/G-CYNIC_5K.bms,Cynic (5KEYS),1,7,long,,,,,,,,,,,,,
+sp2007/gengaozo7klong.zip,gengaozo/gengaozo________________.bme,G e n g a o z o _ L O N G,1,8,long,,,,,,,,,,,,,
+sp2007/godinlove5k.zip,godinlove/GodInLove(5K BEGINNER).bms,God In Love -BMS edit-(5KEYS BEGINNER),1,1,include,4349,129,124,120,443,141,5,81,117,26.134126984,0,79.666666667,96.666666667
+sp2007/godinlove5k.zip,godinlove/GodInLove(5K EASY).bms,God In Love -BMS edit-(5KEYS EASY),1,3,long,,,,,,,,,,,,,
+sp2007/lovebeam5k.zip,lovebeam/love_orange_5Koc.bms,LOVE☆BEAM (orange summer mix),1,7,include,1803,642,586,510,725,121,17,306,459,201.083333333,116.0,282.5,274.0
+sp2007/robita5kln.zip,robita/robita________.bms,ROBITA 3404,1,4,long+undef,,,,,,,,,,,,,
+sp2007/sol5k.zip,sol/sol____________________.bms,Sol'99,1,6,include,1465,356,331,254,664,31,21,356,238,81.75,35.0,105.0,165.0
+sp2008/as_b7_oc.zip,as_b7_oc.bme,Angelic Snow (BEGINNER),1,1,include,2246,116,109,100,282,117,5,34,93,26.433333333,12.0,83.0,84.0
+sp2008/bgm335_oc.zip,5_oc.bms,BGM 33 (5KEYS),1,4,include,1682,244,178,172,612,107,60,234,106,22.351984127,0,55.5,49.833333333
+sp2008/firedup5k.zip,firedup_oc.bml,FIRED UP,1,7,long,,,,,,,,,,,,,
+sp2008/lifedebut.zip,lifedebut.bme,"Life, Debu,",1,15,include,1563,1111,550,242,395,105,6,53,37,16.333333333,16.0,37.0,36.0
+sp2008/omegaIX5klight.zip,omegaIX/atomicsphere_9_omega_ix_light_oc.bms,OMEGA IX (LIGHT),1,4,include,1313,189,164,158,459,178,4,89,137,36.942857143,2.0,82.0,73.0
+sp2008/rainygraveyard7k.zip,rainygraveyard/rainy graveyard [SP ANOTHER].bme,rainy graveyard (SP ANOTHER),1,1,include,1863,99,95,94,402,126,2,4,90,19.687301587,0,71.0,54.0
+sp2008/rainygraveyard7k.zip,rainygraveyard/rainy graveyard [SP HYPER].bme,rainy graveyard (SP HYPER),1,1,include,1849,73,73,72,316,122,0,0,72,15.172222222,0,38.0,37.0
+sp2008/shz5k.zip,eshz_oc.bms,Unseasonable flowering (EASY),1,2,include,2956,250,244,208,657,122,9,195,202,58.907936508,111.5,38.5,40.5
+sp2008/shz5k.zip,shz_oc.bml,Unseasonable flowering (MINIMAL),1,5,long,,,,,,,,,,,,,
+sp2008/sunset7koc.zip,sunset_sp_oc.bme,sunset of my hometown (7K TYPE OC),1,2,include,1275,170,170,162,471,44,13,115,162,44.45,0,76.0,89.0
+sp2008/verzweiflung5k.zip,verzweiflung/11-5k_oc.bms,Verzweiflung (5KEYS),1,4,include,2465,184,166,159,778,74,21,159,142,25.813095238,1.0,31.0,31.0
+sp2009/4_fen_readytogo_sp_oc.zip,4_fen_readytogo_sp_oc.bme,Ready to Go -7KEYS-,1,4,undef,,,,,,,,,,,,,
+sp2009/los-.q_oc.zip,los-.q_oc.bml,los-.q (A),1,9,long+undef,,,,,,,,,,,,,
+sp2009/mjo_oc.zip,mjo_oc/mjo_[1SPN]oc.bme,魔女達の舞踏会[SP NORMAL],1,3,include,1719,120,117,116,583,276,2,3,113,20.757142857,0,58.5,58.0
+sp2009/mjo_oc.zip,mjo_oc/mjo_[2SPH]oc.bme,魔女達の舞踏会[SP HYPER],1,6,include,1719,335,324,301,1038,276,14,62,290,75.883333333,4.0,49.333333333,75.833333333
+sp2009/mjo_oc.zip,mjo_oc/mjo_[3SPA]oc.bme,魔女達の舞踏会[SP ANOTHER],1,9,include,1719,572,403,330,930,276,13,67,177,60.0,2.333333333,84.333333333,72.333333333
+sp2009/morigashigeru_robot_oc.zip,morigashigeru_robot_oc.bme,ロボット (IIDX),1,12,include,1675,821,500,314,650,76,23,380,205,81.075396825,86.0,116.0,149.0
+sp2009/nsad__5keysp_oc.zip,nsad__5keysp_oc.bms,Nine Spot After Dark (5KEYS),1,5,undef,,,,,,,,,,,,,
+sp2009/railgun7n_oc.zip,railgun7n_oc.bml,only my railgun [SP NORMAL],1,6,long,,,,,,,,,,,,,
+sp2009/rg14exoc.zip,rg14!!!!!!.bme,RG14！！！！！！,1,14,branch,,,,,,,,,,,,,
+sp2010/Fireball_07_99_oc.zip,Fireball_07_99_oc.bml,Fireball[7key_insane],1,18,include,1696,1429,1146,71,123,370,53,555,17,6.283333333,6.0,8.0,9.0
+sp2010/animalback_1p-7_oc.zip,1p-7_oc.bme,ANIMALBACK (7KEYS),3,11,include,1874,752,513,314,679,80,21,382,138,44.833333333,41.0,63.5,72.0
+sp2010/hand_to_hand_7k_oc.zip,hand_to_hand_7k_oc.bme,hand to hand (7KEYS),1,12,long,,,,,,,,,,,,,
+sp2010/hand_to_hand_7k_oc.zip,hand_to_hand_7ke_oc.bme,hand to hand (7KEYS NURUI),1,12,long,,,,,,,,,,,,,

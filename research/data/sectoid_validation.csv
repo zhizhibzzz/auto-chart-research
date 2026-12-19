@@ -1,0 +1,16 @@
+﻿song,split,base,method,reference,selected,candidates,covered25,hits25,f1_25,hits50,f1_50
+Metal madness,validation,72,mix,202,431,2035,117,11,0.034755,117,0.369668
+Metal madness,validation,72,stem_student,202,431,2035,117,14,0.044234,110,0.347551
+Metal madness,validation,72,chart_student,202,431,2035,117,47,0.148499,91,0.28752
+Metal madness,validation,72,guitar_only,202,431,1771,167,123,0.388626,171,0.540284
+Metal madness,validation,72,backing_only,202,431,1962,91,0,0.0,114,0.36019
+Metal madness,validation,84,mix,379,431,2035,226,16,0.039506,178,0.439506
+Metal madness,validation,84,stem_student,379,431,2035,226,22,0.054321,178,0.439506
+Metal madness,validation,84,chart_student,379,431,2035,226,89,0.219753,168,0.414815
+Metal madness,validation,84,guitar_only,379,431,1771,312,205,0.506173,290,0.716049
+Metal madness,validation,84,backing_only,379,431,1962,185,3,0.007407,176,0.434568
+Metal madness,validation,96,mix,483,431,2035,272,19,0.041575,243,0.531729
+Metal madness,validation,96,stem_student,483,431,2035,272,33,0.07221,255,0.557987
+Metal madness,validation,96,chart_student,483,431,2035,272,107,0.234136,224,0.490153
+Metal madness,validation,96,guitar_only,483,431,1771,391,240,0.525164,346,0.757112
+Metal madness,validation,96,backing_only,483,431,1962,230,9,0.019694,238,0.520788

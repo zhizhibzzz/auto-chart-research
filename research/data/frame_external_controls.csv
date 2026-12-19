@@ -1,0 +1,17 @@
+﻿song,split,method,source,selected,mean_drop,reduced,retained25,hits25,hits50
+armygeddon,external,frame,no_guitar,592,-0.002104,295,476,210,481
+armygeddon,external,displaced,no_guitar,592,0.029548,384,367,235,463
+armygeddon,external,frame,no_backing,592,0.372368,576,160,247,460
+armygeddon,external,displaced,no_backing,592,0.201645,578,189,230,468
+chaos_god,external,frame,no_guitar,550,-0.010993,267,411,210,320
+chaos_god,external,displaced,no_guitar,550,0.015866,334,324,159,268
+chaos_god,external,frame,no_backing,550,0.398697,547,166,112,289
+chaos_god,external,displaced,no_backing,550,0.205737,519,165,122,288
+internal_degeneration,external,frame,no_guitar,670,0.000476,374,479,293,480
+internal_degeneration,external,displaced,no_guitar,670,0.021208,437,381,173,401
+internal_degeneration,external,frame,no_backing,670,0.357089,646,168,97,233
+internal_degeneration,external,displaced,no_backing,670,0.182853,625,220,130,274
+mutilated_mime,external,frame,no_guitar,581,-0.153976,86,398,304,466
+mutilated_mime,external,displaced,no_guitar,581,-0.019225,260,287,294,459
+mutilated_mime,external,frame,no_backing,581,0.375475,577,243,240,450
+mutilated_mime,external,displaced,no_backing,581,0.207275,566,310,271,478

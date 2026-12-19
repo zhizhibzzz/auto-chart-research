@@ -1,0 +1,112 @@
+﻿first,middle,kind,reference,predicted,hits,clean,returns,boundaries
+drummer1/eval_session/1,drummer3/session1/11,return,2,5,2,0,,4500 8300 12350 15650 20500
+drummer1/eval_session/1,drummer5/eval_session/7,return,2,5,2,0,,4500 8300 11300 15650 20500
+drummer1/eval_session/1,drummer7/eval_session/1,return,2,5,2,0,,4500 8050 11950 15650 20500
+drummer1/eval_session/1,drummer8/eval_session/7,return,2,5,1,0,,4500 7650 10850 15250 20500
+drummer1/eval_session/1,drummer9/session1/7,return,2,5,1,0,,4500 7700 10850 14350 18900
+drummer1/eval_session/1,drummer3/session1/14,return,2,4,1,0,,4500 7950 13950 20500
+drummer1/eval_session/1,drummer5/eval_session/2,return,2,4,0,0,,4500 8750 13250 20500
+drummer1/eval_session/1,drummer7/session3/109,return,2,4,0,0,,4000 7000 12650 18900
+drummer1/eval_session/1,drummer8/eval_session/2,return,2,5,1,0,,4500 7700 11300 14300 20500
+drummer3/session1/11,drummer1/eval_session/1,return,2,5,2,0,,4350 7650 12500 16300 20350
+drummer3/session1/11,drummer5/eval_session/7,return,2,5,2,0,,4350 7650 11300 16250 20350
+drummer3/session1/11,drummer7/eval_session/1,return,2,5,0,0,,3400 6400 10900 14800 18250
+drummer3/session1/11,drummer8/eval_session/7,return,2,5,2,0,,4350 7650 10850 16200 20350
+drummer3/session1/11,drummer9/session1/7,return,2,4,2,0,,4350 7900 16300 20350
+drummer3/session1/11,drummer1/eval_session/2,return,2,5,2,0,,4350 7650 13250 16250 20350
+drummer3/session1/11,drummer5/eval_session/2,return,2,5,2,0,,4350 7700 11750 15550 20350
+drummer3/session1/11,drummer7/session3/109,return,2,5,1,0,,4350 7700 11050 15150 18250
+drummer3/session1/11,drummer8/eval_session/2,return,2,5,1,0,,4350 7800 11300 15250 18250
+drummer5/eval_session/7,drummer1/eval_session/1,return,2,5,2,0,,3300 7650 12500 16300 19300
+drummer5/eval_session/7,drummer3/session1/11,return,2,5,2,0,,3300 8250 12350 15650 19300
+drummer5/eval_session/7,drummer7/eval_session/1,return,2,5,2,0,,3300 8050 11950 15650 19300
+drummer5/eval_session/7,drummer8/eval_session/7,return,2,5,2,0,,3300 7650 10850 16250 19300
+drummer5/eval_session/7,drummer9/session1/7,return,2,4,2,0,,3300 8200 16300 19300
+drummer5/eval_session/7,drummer1/eval_session/2,return,2,5,2,0,,3300 7750 10950 16300 19300
+drummer5/eval_session/7,drummer3/session1/14,return,2,4,1,0,,3300 7850 13950 20650
+drummer5/eval_session/7,drummer7/session3/109,return,2,5,0,0,,3300 6750 10150 15150 19300
+drummer5/eval_session/7,drummer8/eval_session/2,return,2,5,1,0,,3300 7800 11300 15300 19300
+drummer7/eval_session/1,drummer1/eval_session/1,return,2,5,2,0,,3950 7650 12500 16050 19950
+drummer7/eval_session/1,drummer3/session1/11,return,2,4,0,0,,6800 10250 14400 19950
+drummer7/eval_session/1,drummer5/eval_session/7,return,2,5,2,0,,3950 7650 11300 16050 19950
+drummer7/eval_session/1,drummer8/eval_session/7,return,2,5,2,0,,3950 7650 10850 16050 19950
+drummer7/eval_session/1,drummer9/session1/7,return,2,5,2,0,,3950 7900 12650 16050 19950
+drummer7/eval_session/1,drummer1/eval_session/2,return,2,4,2,0,,3950 7950 16050 19950
+drummer7/eval_session/1,drummer3/session1/14,return,2,5,1,0,,3950 7950 11200 14200 19950
+drummer7/eval_session/1,drummer5/eval_session/2,return,2,5,2,0,,3950 7950 11750 15550 19950
+drummer7/eval_session/1,drummer8/eval_session/2,return,2,5,1,0,,3950 7950 11300 15250 19950
+drummer8/eval_session/7,drummer1/eval_session/1,return,2,4,1,0,,7250 12500 15650 18850
+drummer8/eval_session/7,drummer3/session1/11,return,2,4,2,0,,8200 12350 15650 18850
+drummer8/eval_session/7,drummer5/eval_session/7,return,2,4,2,0,,8250 11300 15650 18850
+drummer8/eval_session/7,drummer7/eval_session/1,return,2,4,2,0,,8050 11950 15650 18850
+drummer8/eval_session/7,drummer9/session1/7,return,2,4,0,0,,7200 10850 14350 18000
+drummer8/eval_session/7,drummer1/eval_session/2,return,2,4,0,0,,6800 10800 14750 18850
+drummer8/eval_session/7,drummer3/session1/14,return,2,2,1,0,,8050 13950
+drummer8/eval_session/7,drummer5/eval_session/2,return,2,3,1,0,,8750 13250 16500
+drummer8/eval_session/7,drummer7/session3/109,return,2,4,1,0,,8850 12650 15650 18850
+drummer9/session1/7,drummer1/eval_session/1,return,2,5,1,0,,3000 6350 10900 15700 18850
+drummer9/session1/7,drummer3/session1/11,return,2,3,2,0,,8300 12350 15900
+drummer9/session1/7,drummer5/eval_session/7,return,2,3,2,0,,8300 11300 16200
+drummer9/session1/7,drummer7/eval_session/1,return,2,4,2,0,,4650 8050 11950 15900
+drummer9/session1/7,drummer8/eval_session/7,return,2,5,0,0,,3000 6350 10000 15200 18850
+drummer9/session1/7,drummer1/eval_session/2,return,2,4,1,0,,3000 6300 10800 16200
+drummer9/session1/7,drummer3/session1/14,return,2,2,0,0,,7100 13950
+drummer9/session1/7,drummer5/eval_session/2,return,2,3,0,0,,8750 13250 18850
+drummer9/session1/7,drummer7/session3/109,return,2,3,0,0,,8850 12650 18850
+drummer9/session1/7,drummer8/eval_session/2,return,2,5,0,0,,3000 6300 11300 15250 18850
+drummer1/eval_session/2,drummer3/session1/11,return,2,5,2,0,,5250 8250 12350 15650 18950
+drummer1/eval_session/2,drummer5/eval_session/7,return,2,5,2,0,,5250 8300 11300 15750 18950
+drummer1/eval_session/2,drummer7/eval_session/1,return,2,4,2,0,,3000 8050 11950 15950
+drummer1/eval_session/2,drummer8/eval_session/7,return,2,4,0,0,,5250 10850 14800 18800
+drummer1/eval_session/2,drummer9/session1/7,return,2,4,1,0,,3000 8200 14300 18800
+drummer1/eval_session/2,drummer3/session1/14,return,2,5,1,0,,3000 7900 13950 17100 21000
+drummer1/eval_session/2,drummer5/eval_session/2,return,2,5,0,0,,5250 8750 13250 17100 21000
+drummer1/eval_session/2,drummer7/session3/109,return,2,5,1,0,,5250 8850 12650 15650 18800
+drummer1/eval_session/2,drummer8/eval_session/2,return,2,4,0,0,,5250 9050 14300 18950
+drummer3/session1/14,drummer1/eval_session/1,return,2,3,1,0,,5950 12500 15950
+drummer3/session1/14,drummer5/eval_session/7,return,2,3,1,0,,5950 12650 15850
+drummer3/session1/14,drummer7/eval_session/1,return,2,4,1,0,,3200 6200 11950 15950
+drummer3/session1/14,drummer8/eval_session/7,return,2,3,1,0,,5950 12600 16050
+drummer3/session1/14,drummer9/session1/7,return,2,2,0,0,,5950 15100
+drummer3/session1/14,drummer1/eval_session/2,return,2,3,1,0,,5950 9100 15900
+drummer3/session1/14,drummer5/eval_session/2,return,2,4,1,0,,3200 6200 11750 15950
+drummer3/session1/14,drummer7/session3/109,return,2,2,0,0,,5950 15450
+drummer3/session1/14,drummer8/eval_session/2,return,2,3,1,0,,5950 8950 15800
+drummer5/eval_session/2,drummer1/eval_session/1,return,2,4,0,0,,5250 12500 16750 19750
+drummer5/eval_session/2,drummer3/session1/11,return,2,5,2,0,,3750 7550 12350 15700 19750
+drummer5/eval_session/2,drummer7/eval_session/1,return,2,5,2,0,,3750 7550 11950 15950 19750
+drummer5/eval_session/2,drummer8/eval_session/7,return,2,5,1,0,,5250 8500 12600 16750 19750
+drummer5/eval_session/2,drummer9/session1/7,return,2,3,0,0,,5250 16750 19750
+drummer5/eval_session/2,drummer1/eval_session/2,return,2,5,0,0,,5250 9100 13250 16750 19750
+drummer5/eval_session/2,drummer3/session1/14,return,2,5,1,0,,3750 7950 11200 14200 19750
+drummer5/eval_session/2,drummer7/session3/109,return,2,5,0,0,,5250 8850 12650 16750 19750
+drummer5/eval_session/2,drummer8/eval_session/2,return,2,5,1,0,,3750 7950 11300 14300 19750
+drummer7/session3/109,drummer1/eval_session/1,return,2,4,0,0,,4650 10900 15000 20650
+drummer7/session3/109,drummer3/session1/11,return,2,5,1,0,,3050 7150 10250 15700 20650
+drummer7/session3/109,drummer5/eval_session/7,return,2,5,0,0,,3050 7150 11300 14750 20650
+drummer7/session3/109,drummer8/eval_session/7,return,2,5,1,0,,4650 7650 10850 16850 20650
+drummer7/session3/109,drummer9/session1/7,return,2,3,0,0,,4650 16850 20650
+drummer7/session3/109,drummer1/eval_session/2,return,2,5,1,0,,4650 7650 10800 16850 20650
+drummer7/session3/109,drummer3/session1/14,return,2,4,0,0,,3050 7450 13950 20650
+drummer7/session3/109,drummer5/eval_session/2,return,2,5,0,0,,4650 8750 13250 16850 20650
+drummer7/session3/109,drummer8/eval_session/2,return,2,5,1,0,,4650 7650 11300 14300 20650
+drummer8/eval_session/2,drummer1/eval_session/1,return,2,5,1,0,,3300 6300 12500 15700 19300
+drummer8/eval_session/2,drummer3/session1/11,return,2,5,1,0,,3300 7250 10250 15800 19300
+drummer8/eval_session/2,drummer5/eval_session/7,return,2,5,1,0,,3300 7300 11300 15800 19300
+drummer8/eval_session/2,drummer7/eval_session/1,return,2,5,1,0,,3300 7250 11950 15950 19300
+drummer8/eval_session/2,drummer9/session1/7,return,2,5,0,0,,3300 7250 10850 14300 19300
+drummer8/eval_session/2,drummer1/eval_session/2,return,2,5,0,0,,3300 6300 10950 17050 21000
+drummer8/eval_session/2,drummer3/session1/14,return,2,5,1,0,,3300 7800 13950 16950 21000
+drummer8/eval_session/2,drummer5/eval_session/2,return,2,5,1,0,,3300 6300 11750 15950 19300
+drummer8/eval_session/2,drummer7/session3/109,return,2,5,1,0,,3300 6300 12650 15650 19300
+drummer1/eval_session/1,drummer1/eval_session/1,repeat,0,5,0,0,,4500 7700 10900 15700 18900
+drummer3/session1/11,drummer3/session1/11,repeat,0,4,0,0,,7250 10250 15250 18250
+drummer5/eval_session/7,drummer5/eval_session/7,repeat,0,5,0,0,,3300 9150 13500 17150 20650
+drummer7/eval_session/1,drummer7/eval_session/1,repeat,0,4,0,0,,5300 9150 13300 19950
+drummer8/eval_session/7,drummer8/eval_session/7,repeat,0,4,0,0,,5900 8900 13900 16900
+drummer9/session1/7,drummer9/session1/7,repeat,0,0,0,0,,
+drummer1/eval_session/2,drummer1/eval_session/2,repeat,0,4,0,0,,5250 10950 14850 18950
+drummer3/session1/14,drummer3/session1/14,repeat,0,4,0,0,,5950 9600 13950 17600
+drummer5/eval_session/2,drummer5/eval_session/2,repeat,0,5,0,0,,5250 8750 13250 16750 19750
+drummer7/session3/109,drummer7/session3/109,repeat,0,5,0,0,,4650 8850 12650 16850 20650
+drummer8/eval_session/2,drummer8/eval_session/2,repeat,0,5,0,0,,3300 6300 11300 14300 19300

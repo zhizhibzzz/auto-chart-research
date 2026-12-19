@@ -1,0 +1,14 @@
+﻿keys,measure,measure_fraction,normal_samples,hyper_samples
+5,24,0,amen_001.wav,b_snare_v127l32o5c.wav
+5,24,9/16,b_hoo_v127l32o5c.wav,b_snare_v127l32o5c.wav
+5,40,9/16,b_hoo_v127l32o5c.wav,b_snare_v127l32o5c.wav
+7,9,3/8,b_oh_v100l16o5c.wav,b_lead_v100l8o5b.wav
+7,9,7/8,b_oh_v100l16o5c.wav,b_lead_v100l8o5b.wav
+7,10,3/8,b_oh_v100l16o5c.wav,b_lead_v100l8o6d.wav
+7,11,3/8,b_oh_v100l16o5c.wav,b_lead_v100l8o5b.wav
+7,11,7/8,b_oh_v100l16o5c.wav,b_lead_v100l8o5b.wav
+7,12,3/8,b_oh_v100l16o5c.wav,b_lead_v100l8o6d.wav
+14,24,9/16,b_snare_v127l32o5c.wav,b_hoo_v127l32o5c.wav
+14,24,5/8,b_snare_v127l32o5c.wav,b_hoo_v127l32o5c.wav
+14,24,11/16,b_snare_v127l32o5c.wav,b_hoo_v127l32o5c.wav
+14,24,3/4,b_snare_v127l32o5c.wav,b_hoo_v127l4o5c.wav

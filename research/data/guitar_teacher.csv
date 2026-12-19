@@ -1,0 +1,16 @@
+﻿song,split,base,method,input,selected,guitar_unique,guitar_hits25,backing_unique,backing_hits25,hits25,hits50,retained25
+Metal madness,validation,96,frame,full,431,264,34,263,172,223,248,431
+Metal madness,validation,96,frame,no_guitar,431,264,29,263,188,225,241,360
+Metal madness,validation,96,frame,no_backing,431,264,105,263,16,191,299,102
+Metal madness,validation,96,displaced,full,431,264,53,263,164,187,229,431
+Metal madness,validation,96,displaced,no_guitar,431,264,35,263,201,200,223,304
+Metal madness,validation,96,displaced,no_backing,431,264,135,263,25,184,310,127
+Metal madness,validation,96,teacher,full,431,264,47,263,137,42,239,431
+Metal madness,validation,96,teacher,no_guitar,431,264,19,263,184,16,207,273
+Metal madness,validation,96,teacher,no_backing,431,264,138,263,31,181,295,168
+Metal madness,validation,96,muted_negative,full,431,264,46,263,64,42,179,431
+Metal madness,validation,96,muted_negative,no_guitar,431,264,40,263,99,25,149,179
+Metal madness,validation,96,muted_negative,no_backing,431,264,94,263,35,110,204,206
+Metal madness,validation,96,flux,full,431,264,33,263,224,19,243,431
+Metal madness,validation,96,flux,no_guitar,431,264,0,263,263,9,238,359
+Metal madness,validation,96,flux,no_backing,431,264,264,263,0,240,346,110

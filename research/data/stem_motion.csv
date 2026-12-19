@@ -1,0 +1,91 @@
+﻿song,split,method,source,lag_ms,selected,changed_selected,anchors,stationary,moved,neither,both
+Metal madness,validation,flux,guitar,-50,431,431,425,343,8,74,0
+Metal madness,validation,frame,guitar,-50,431,431,425,340,1,84,0
+Metal madness,validation,displaced,guitar,-50,431,431,425,261,19,145,0
+Metal madness,validation,flux,guitar,50,431,431,425,331,8,86,0
+Metal madness,validation,frame,guitar,50,431,431,425,333,5,87,0
+Metal madness,validation,displaced,guitar,50,431,431,425,266,19,140,0
+Metal madness,validation,flux,backing,-50,431,431,425,8,331,86,0
+Metal madness,validation,frame,backing,-50,431,431,425,5,333,87,0
+Metal madness,validation,displaced,backing,-50,431,431,425,19,266,140,0
+Metal madness,validation,flux,backing,50,431,431,425,8,343,74,0
+Metal madness,validation,frame,backing,50,431,431,425,1,340,84,0
+Metal madness,validation,displaced,backing,50,431,431,425,19,261,145,0
+Metal madness,validation,flux,both,-50,431,431,425,0,425,0,0
+Metal madness,validation,frame,both,-50,431,431,425,0,425,0,0
+Metal madness,validation,displaced,both,-50,431,431,425,0,425,0,0
+Metal madness,validation,flux,both,50,431,431,425,0,425,0,0
+Metal madness,validation,frame,both,50,431,431,425,0,425,0,0
+Metal madness,validation,displaced,both,50,431,431,425,0,425,0,0
+armygeddon,external,flux,guitar,-50,592,592,592,495,7,90,0
+armygeddon,external,frame,guitar,-50,592,592,591,380,13,198,0
+armygeddon,external,displaced,guitar,-50,592,592,591,225,60,306,0
+armygeddon,external,flux,guitar,50,592,592,592,499,5,88,0
+armygeddon,external,frame,guitar,50,592,592,591,377,5,209,0
+armygeddon,external,displaced,guitar,50,592,592,591,240,42,309,0
+armygeddon,external,flux,backing,-50,592,592,592,5,499,88,0
+armygeddon,external,frame,backing,-50,592,592,591,5,377,209,0
+armygeddon,external,displaced,backing,-50,592,592,591,42,240,309,0
+armygeddon,external,flux,backing,50,592,592,592,7,495,90,0
+armygeddon,external,frame,backing,50,592,592,591,13,380,198,0
+armygeddon,external,displaced,backing,50,592,592,591,60,225,306,0
+armygeddon,external,flux,both,-50,592,592,592,0,592,0,0
+armygeddon,external,frame,both,-50,592,592,591,0,591,0,0
+armygeddon,external,displaced,both,-50,592,592,591,0,591,0,0
+armygeddon,external,flux,both,50,592,592,592,0,591,1,0
+armygeddon,external,frame,both,50,592,592,591,0,591,0,0
+armygeddon,external,displaced,both,50,592,592,591,0,591,0,0
+chaos_god,external,flux,guitar,-50,550,550,550,463,1,86,0
+chaos_god,external,frame,guitar,-50,550,550,549,348,8,193,0
+chaos_god,external,displaced,guitar,-50,550,550,549,228,55,266,0
+chaos_god,external,flux,guitar,50,550,550,550,448,0,102,0
+chaos_god,external,frame,guitar,50,550,550,549,342,6,201,0
+chaos_god,external,displaced,guitar,50,550,550,549,222,48,279,0
+chaos_god,external,flux,backing,-50,550,550,550,0,448,102,0
+chaos_god,external,frame,backing,-50,550,550,549,6,342,201,0
+chaos_god,external,displaced,backing,-50,550,550,549,48,222,279,0
+chaos_god,external,flux,backing,50,550,550,550,1,463,86,0
+chaos_god,external,frame,backing,50,550,550,549,8,348,193,0
+chaos_god,external,displaced,backing,50,550,550,549,55,228,266,0
+chaos_god,external,flux,both,-50,550,550,550,0,550,0,0
+chaos_god,external,frame,both,-50,550,550,549,0,549,0,0
+chaos_god,external,displaced,both,-50,550,550,549,0,549,0,0
+chaos_god,external,flux,both,50,550,550,550,0,550,0,0
+chaos_god,external,frame,both,50,550,550,549,0,549,0,0
+chaos_god,external,displaced,both,50,550,550,549,0,549,0,0
+internal_degeneration,external,flux,guitar,-50,670,670,670,594,4,72,0
+internal_degeneration,external,frame,guitar,-50,670,670,670,358,29,283,0
+internal_degeneration,external,displaced,guitar,-50,670,670,670,225,92,353,0
+internal_degeneration,external,flux,guitar,50,670,670,670,594,1,75,0
+internal_degeneration,external,frame,guitar,50,670,670,670,388,25,257,0
+internal_degeneration,external,displaced,guitar,50,670,670,670,253,66,351,0
+internal_degeneration,external,flux,backing,-50,670,670,670,1,594,75,0
+internal_degeneration,external,frame,backing,-50,670,670,670,25,388,257,0
+internal_degeneration,external,displaced,backing,-50,670,670,670,66,253,351,0
+internal_degeneration,external,flux,backing,50,670,670,670,4,594,72,0
+internal_degeneration,external,frame,backing,50,670,670,670,29,358,283,0
+internal_degeneration,external,displaced,backing,50,670,670,670,92,225,353,0
+internal_degeneration,external,flux,both,-50,670,670,670,0,670,0,0
+internal_degeneration,external,frame,both,-50,670,670,670,0,670,0,0
+internal_degeneration,external,displaced,both,-50,670,670,670,0,670,0,0
+internal_degeneration,external,flux,both,50,670,670,670,0,670,0,0
+internal_degeneration,external,frame,both,50,670,670,670,0,670,0,0
+internal_degeneration,external,displaced,both,50,670,670,670,0,670,0,0
+mutilated_mime,external,flux,guitar,-50,581,581,578,448,7,123,0
+mutilated_mime,external,frame,guitar,-50,581,581,578,305,28,245,0
+mutilated_mime,external,displaced,guitar,-50,581,581,578,109,169,300,0
+mutilated_mime,external,flux,guitar,50,581,581,578,468,2,108,0
+mutilated_mime,external,frame,guitar,50,581,581,578,313,33,232,0
+mutilated_mime,external,displaced,guitar,50,581,581,578,144,140,294,0
+mutilated_mime,external,flux,backing,-50,581,581,578,2,468,108,0
+mutilated_mime,external,frame,backing,-50,581,581,578,33,313,232,0
+mutilated_mime,external,displaced,backing,-50,581,581,578,140,144,294,0
+mutilated_mime,external,flux,backing,50,581,581,578,7,448,123,0
+mutilated_mime,external,frame,backing,50,581,581,578,28,305,245,0
+mutilated_mime,external,displaced,backing,50,581,581,578,169,109,300,0
+mutilated_mime,external,flux,both,-50,581,581,578,0,578,0,0
+mutilated_mime,external,frame,both,-50,581,581,578,0,578,0,0
+mutilated_mime,external,displaced,both,-50,581,581,578,0,578,0,0
+mutilated_mime,external,flux,both,50,581,581,578,0,578,0,0
+mutilated_mime,external,frame,both,50,581,581,578,0,578,0,0
+mutilated_mime,external,displaced,both,50,581,581,578,0,578,0,0
