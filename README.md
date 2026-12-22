@@ -4,6 +4,8 @@
 
 Research on rhythm-game chart generation from stereo mixes. Includes a three-density onset selector, synthetic voice-tracking experiments and reproducible evaluation tools.
 
+[项目阶段评估：已验证能力、失败证据和下一步](PROJECT-STATUS.md)
+
 在 [101 份 BMS 的统计](research/02-evidence.md)中，54,427 个可打时刻里有 32,671 个同时出现背景声。即使知道按键时间，也很难判断玩家正在演奏哪个声音。这个项目把起音检测、声部跟随和采音选择分开检验。
 
 ## 试用
