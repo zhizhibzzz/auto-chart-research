@@ -70,9 +70,14 @@ python -B experiments/nested-skeleton-141/skeleton.py input.wav output-demo
 ```bash
 python -B -m unittest discover -s research
 python -B check_experiments.py
+python -B experiments/voice-following-phase-one/check.py
 ```
 
-基础测试在缺少曲包、权重等材料时会报告跳过。实验检查按目录创建独立进程，先验证各方案的 SHA-256。第 132、133、134 号在导入时需要第 131 号私有冻结文件，缺少时整组跳过。请保留 Git 中受校验文件的原始换行格式。
+基础测试在干净的公开环境中会跳过依赖私有材料的项目。如果系统临时目录中已有 `auto-first-time-eval/source.zip`，三项历史复算会尝试读取 `local/voices.npz`，其中两项还依赖第 34 号实验的 `local/mix-choice-34/raw` 基线。材料不齐会导致失败。只检查公开材料时，请给测试进程指定独立的空临时目录（Windows 下设置 TEMP 与 TMP），保留原实验文件。
+
+实验检查按目录创建独立进程，先验证各方案的 SHA-256。第 132、133、134 号在导入时需要第 131 号私有冻结文件，缺少时整组跳过。请保留 Git 中受校验文件的原始换行格式。
+
+第三条命令单独检查[声部连续跟随第一阶段](experiments/voice-following-phase-one/)的 96 行匿名统计，输出两档容差和两条基线的差值。它不读取音频、加载权重或重训模型。
 
 <a id="scope"></a>
 ## 复现边界
