@@ -6,6 +6,10 @@ Research on rhythm-game chart generation from stereo mixes. Includes a three-den
 
 [项目阶段评估：已验证能力、失败证据和下一步](PROJECT-STATUS.md)
 
+**2026-12-31 研究更新** · [声部连续跟随第一阶段](experiments/voice-following-phase-one/)比较暂缓连接到期后的三种路径选择策略，附匿名逐作品计数和复核脚本。第 21 轮未通过验收，固定连续性奖励仍为 0.15。
+
+想导入音频、编辑和试玩谱面，可下载独立项目[拾音 Shiyin](https://github.com/zhizhibzzz/shiyin/releases/latest)。它使用浏览器内的检测器，研究数据与评估分数不适用于便携版。
+
 在 [101 份 BMS 的统计](research/02-evidence.md)中，54,427 个可打时刻里有 32,671 个同时出现背景声。即使知道按键时间，也很难判断玩家正在演奏哪个声音。这个项目把起音检测、声部跟随和采音选择分开检验。
 
 ## 试用
@@ -29,7 +33,7 @@ python experiments/nested-skeleton-141/skeleton.py input.wav output-demo
 
 打开 `output-demo/onsets.csv`，筛选 `nested_standard=1`，按 `onset_ms` 读取标准档的落音时间。轻量档的点全部包含在标准档里，标准档的点全部包含在密集档里。详情见 [141 号算法](experiments/nested-skeleton-141/report.md)。
 
-当前输出是候选时间和三档选点。项目尚未生成完整键位，也没有通过真人实验确认可玩性或谱师意图。
+本仓库的研究工具输出候选时间和三档选点。完整排键与试玩由独立客户端提供，尚未通过真人实验确认可玩性或谱师意图。
 
 ## 从哪里读起
 
@@ -49,6 +53,6 @@ python experiments/nested-skeleton-141/skeleton.py input.wav output-demo
 
 ## 仓库范围与许可
 
-[research](research/) 包含基础代码、测试、研究笔记和派生统计。[experiments](experiments/) 收录部分追踪器与第 129–145 号阶段研究。公开版按可分发范围整理，部分历史实验依赖本地材料，详见[复现边界](REPRODUCE.md#scope)。
+[research](research/) 包含基础代码、测试、研究笔记和派生统计。[experiments](experiments/) 收录部分追踪器、第 129–145 号阶段研究与声部连续跟随的阶段统计。公开版按可分发范围整理，部分历史实验依赖本地材料，详见[复现边界](REPRODUCE.md#scope)。
 
 项目自有代码和文档采用 [MIT 许可证](LICENSE)。第三方作品和数据的权利归各自权利人所有。本仓库不分发原始曲包、录音、谱面、训练权重或本地留出集。
